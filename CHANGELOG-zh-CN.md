@@ -27,6 +27,5 @@
 
 ### 待更新事项
 
-- 在第一次 Zenodo 归档后，把生成的版本 DOI 记录到 main 分支文档中。
 - 如果仓库 slug 发生变化，确认或更新 fork URL `https://github.com/ulissesflores/mirofish-citation-edition`。
 - 每当引入代码层、依赖层或打包层修改时，都要更新 changelog。

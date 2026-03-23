@@ -1,7 +1,7 @@
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-minted_on_first_archive-blue.svg)](./docs/CITATION-GUIDE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
 [![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
@@ -42,7 +42,7 @@ MiroFish מוצג על ידי הפרויקט המקורי כמנוע חיזוי 
 ## זרימת עבודה מומלצת לציטוט
 
 - השתמשו בתיבת “Cite this repository” של GitHub לאחר ש־`CITATION.cff` יופעל.
-- לאחר הארכוב הראשון ב‑Zenodo, עדכנו את התיעוד ב‑branch הראשי ואת מטא־דאטת הציטוט ב‑DOI הגרסאי שהונפק.
+- השתמשו ב‑DOI הגרסאי `10.5281/zenodo.19189253` כאשר אתם מצטטים מהדורה ארכיונית זו.
 - ציטטו את גרסת ה‑fork הארכיונית כאשר יש צורך לציין במדויק את מהדורת הציטוט הרב־לשונית ששימשה בעבודה.
 - הזכירו או צטטו גם את מאגר ה‑MiroFish המקורי כאשר דנים במחברוּת המקורית, במימוש המקורי או בחדשנות של הפרויקט המקורי.
 
@@ -72,7 +72,8 @@ MiroFish מוצג על ידי הפרויקט המקורי כמנוע חיזוי 
 - גרסת מהדורת הציטוט: `0.1.2-citation.1`
 - תג release: `v0.1.2-citation.1`
 - גרסאות manifests פנימיים של חבילות שנשמרו מה‑upstream: `0.1.0`
-- סטטוס DOI: ממתין לרישום Zenodo עבור release זו
+- DOI גרסאי: `10.5281/zenodo.19189253`
+- רשומת Zenodo: `https://zenodo.org/records/19189253`
 - הרישיון נשמר מה־upstream: AGPL-3.0
 
 ## קישורים מהירים

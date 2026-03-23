@@ -1,7 +1,7 @@
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-minted_on_first_archive-blue.svg)](./docs/CITATION-GUIDE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
 [![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
@@ -42,7 +42,7 @@ MiroFish 在上游项目中被描述为一种多智能体预测引擎和群体�
 ## 推荐引用流程
 
 - `CITATION.cff` 生效后，使用 GitHub 的 “Cite this repository” 功能。
-- 第一次 Zenodo 归档之后，把生成的版本 DOI 记录到 main 分支文档和引文元数据中。
+- 引用这个归档版本时，请使用版本 DOI `10.5281/zenodo.19189253`。
 - 如果你需要准确指向研究中实际使用的多语言引用版，请引用这个 fork 的归档 release。
 - 如果你讨论的是原始作者身份、原始实现或上游创新，也应提及或补充引用 MiroFish 的上游仓库。
 
@@ -72,7 +72,8 @@ MiroFish 在上游项目中被描述为一种多智能体预测引擎和群体�
 - 引用版版本：`0.1.2-citation.1`
 - release 标签：`v0.1.2-citation.1`
 - 仍保留上游内部包 manifest 版本：`0.1.0`
-- DOI 状态：等待 Zenodo 为此 release 完成注册
+- 版本 DOI：`10.5281/zenodo.19189253`
+- Zenodo 记录：`https://zenodo.org/records/19189253`
 - 从上游保留的许可证：AGPL-3.0
 
 ## 快速链接

@@ -24,6 +24,7 @@
 
 - GitHub release を作成する。
 - Zenodo でリポジトリを有効化し、その release をアーカイブする。
+- この release の version DOI は `10.5281/zenodo.19189253` です。
 - 発行された version DOI を main ブランチのドキュメントと人向けの引用例に記録する。
 - すでにアーカイブ済みの成果物へ DOI を埋め込むためだけに、2 回目の release を作成しない。
 
@@ -33,9 +34,9 @@
 - `.zenodo.json` は Zenodo 固有メタデータと contributor 役割制御向けです。
 - 人間向けの引用説明はこの文書と README に置かれています。
 
-## APA スタイル用テンプレート（release 後に発行 DOI を挿入）
+## APA スタイル例
 
-BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/[Zenodo が初回 release 後に発行した version DOI を挿入]
+BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
 ## BibTeX 例
 
@@ -46,7 +47,7 @@ BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]
   version = {0.1.2-citation.1},
   year    = {2026},
   url     = {https://github.com/ulissesflores/mirofish-citation-edition},
-  doi     = {[Zenodo が初回 release 後に発行した version DOI を挿入]},
+  doi     = {10.5281/zenodo.19189253},
   note    = {Ulisses Flores によりキュレーションされた多言語引用対応 fork}
 }
 ```

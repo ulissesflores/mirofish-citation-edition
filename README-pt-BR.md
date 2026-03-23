@@ -1,7 +1,7 @@
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-minted_on_first_archive-blue.svg)](./docs/CITATION-GUIDE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
 [![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
@@ -42,7 +42,7 @@ A autoria original do software permanece com **BaiFu (GitHub: 666ghj)** e os con
 ## Fluxo recomendado de citação
 
 - Use a caixa “Cite this repository” do GitHub quando o `CITATION.cff` estiver ativo.
-- Depois do primeiro arquivamento no Zenodo, registre o DOI versionado emitido na documentação do branch principal e nos metadados de citação.
+- Use o DOI versionado `10.5281/zenodo.19189253` ao citar esta edição arquivada.
 - Cite a release arquivada do fork quando você precisar indicar exatamente a edição multilíngue usada no seu trabalho.
 - Mencione ou cite adicionalmente o repositório upstream do MiroFish quando estiver discutindo autoria original, implementação original ou inovação do projeto de origem.
 
@@ -72,7 +72,8 @@ A documentação usa deliberadamente nomes de entidades explícitos, perguntas e
 - Versão da edição de citação: `0.1.2-citation.1`
 - Tag de release: `v0.1.2-citation.1`
 - Versões internas de manifests de pacote preservadas do upstream: `0.1.0`
-- Status do DOI: aguardando registro do Zenodo para esta release
+- DOI versionado: `10.5281/zenodo.19189253`
+- Registro no Zenodo: `https://zenodo.org/records/19189253`
 - Licença preservada do upstream: AGPL-3.0
 
 ## Links rápidos

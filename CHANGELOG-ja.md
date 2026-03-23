@@ -27,6 +27,5 @@
 
 ### 保留中の更新
 
-- 最初の Zenodo アーカイブ後に、発行された version DOI を main ブランチのドキュメントに記録すること。
 - リポジトリ slug が変わる場合は fork URL `https://github.com/ulissesflores/mirofish-citation-edition` を確認または更新すること。
 - コード変更、依存関係変更、パッケージング変更が入ったら changelog を更新すること。

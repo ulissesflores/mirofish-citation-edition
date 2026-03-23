@@ -13,6 +13,7 @@ repository-code: "https://github.com/ulissesflores/mirofish-citation-edition"
 url: "https://github.com/ulissesflores/mirofish-citation-edition"
 version: "0.1.2-citation.1"
 date-released: "2026-03-23"
+doi: "10.5281/zenodo.19189253"
 license: AGPL-3.0-only
 keywords:
   - MiroFish

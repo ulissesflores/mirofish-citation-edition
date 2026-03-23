@@ -24,6 +24,7 @@
 
 - צרו release ב‑GitHub.
 - חברו את המאגר ל‑Zenodo וארכבו את ה‑release.
+- עבור release זה, ה‑DOI הגרסאי הוא `10.5281/zenodo.19189253`.
 - רשמו את ה‑DOI הגרסאי שהונפק בתיעוד שב‑branch הראשי ובדוגמאות הציטוט האנושיות.
 - אל תיצרו release שני רק כדי להטמיע את ה‑DOI בתוך הארטיפקט שכבר אורכב.
 
@@ -33,9 +34,9 @@
 - `.zenodo.json` מיועד למטא־דאטה ייעודי ל‑Zenodo ולשליטה בתפקידי תורמים.
 - הנחיות הציטוט לקריאה אנושית נמצאות במסמך זה ובקובצי README.
 
-## תבנית בסגנון APA (הכניסו את ה‑DOI שהונפק לאחר ה‑release)
+## דוגמה בסגנון APA
 
-BaiFu. (2026). *MiroFish Citation Edition* (גרסה 0.1.2-citation.1) [תוכנה]. Zenodo. https://doi.org/[הכניסו את ה‑DOI הגרסאי שהונפק על ידי Zenodo לאחר ה‑release הראשון]
+BaiFu. (2026). *MiroFish Citation Edition* (גרסה 0.1.2-citation.1) [תוכנה]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
 ## דוגמת BibTeX
 
@@ -46,7 +47,7 @@ BaiFu. (2026). *MiroFish Citation Edition* (גרסה 0.1.2-citation.1) [תוכנ
   version = {0.1.2-citation.1},
   year    = {2026},
   url     = {https://github.com/ulissesflores/mirofish-citation-edition},
-  doi     = {[הכניסו את ה‑DOI הגרסאי שהונפק על ידי Zenodo לאחר ה‑release הראשון]},
+  doi     = {10.5281/zenodo.19189253},
   note    = {fork רב־לשוני מוכן לציטוט, באצירת Ulisses Flores}
 }
 ```

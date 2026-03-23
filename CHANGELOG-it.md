@@ -27,6 +27,5 @@ Basato sull’upstream MiroFish **v0.1.2** in `https://github.com/666ghj/MiroFis
 
 ### Aggiornamenti in sospeso
 
-- Registrare il DOI versionato emesso nella documentazione del branch principale dopo il primo archivio Zenodo.
 - Confermare o aggiornare l’URL del fork `https://github.com/ulissesflores/mirofish-citation-edition` se lo slug del repository cambia.
 - Aggiornare il changelog ogni volta che vengono introdotte modifiche di codice, dipendenze o packaging.

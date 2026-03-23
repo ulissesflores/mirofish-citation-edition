@@ -24,6 +24,7 @@
 
 - 先创建 GitHub release。
 - 在 Zenodo 中启用该仓库并归档 release。
+- 对于这次 release，版本 DOI 是 `10.5281/zenodo.19189253`。
 - 把生成的版本 DOI 记录到 main 分支文档和面向人的引用示例中。
 - 不要仅仅为了把 DOI 写进已归档的产物而再创建第二个 release。
 
@@ -33,9 +34,9 @@
 - `.zenodo.json` 用于 Zenodo 专用元数据和贡献角色控制。
 - 面向人的引用说明放在本文件和 README 中。
 
-## APA 风格模板（在 release 后插入已生成 DOI）
+## APA 风格示例
 
-BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/[插入 Zenodo 在第一次 release 后生成的版本 DOI]
+BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
 ## BibTeX 示例
 
@@ -46,7 +47,7 @@ BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Software]
   version = {0.1.2-citation.1},
   year    = {2026},
   url     = {https://github.com/ulissesflores/mirofish-citation-edition},
-  doi     = {[插入 Zenodo 在第一次 release 后生成的版本 DOI]},
+  doi     = {10.5281/zenodo.19189253},
   note    = {由 Ulisses Flores 策展的多语言引用版 fork}
 }
 ```

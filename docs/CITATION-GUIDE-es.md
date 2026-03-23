@@ -24,6 +24,7 @@ El objeto principal a citar en este repositorio es la release archivada de este 
 
 - Crea la release en GitHub.
 - Habilita el repositorio en Zenodo y archiva la release.
+- Para esta release, el DOI versionado es `10.5281/zenodo.19189253`.
 - Registra el DOI versionado emitido en la documentación de la rama principal y en los ejemplos humanos de citación.
 - No crees una segunda release solo para incrustar el DOI en el artefacto ya archivado.
 
@@ -33,9 +34,9 @@ El objeto principal a citar en este repositorio es la release archivada de este 
 - `.zenodo.json` está pensado para metadatos específicos de Zenodo y control de roles de contribución.
 - La guía humana de citación vive en este documento y en los archivos README.
 
-## Plantilla en estilo APA (inserta el DOI emitido tras la release)
+## Ejemplo en estilo APA
 
-BaiFu. (2026). *MiroFish Citation Edition* (Versión 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/[inserta el DOI versionado emitido por Zenodo tras la primera release]
+BaiFu. (2026). *MiroFish Citation Edition* (Versión 0.1.2-citation.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
 ## Ejemplo BibTeX
 
@@ -46,7 +47,7 @@ BaiFu. (2026). *MiroFish Citation Edition* (Versión 0.1.2-citation.1) [Software
   version = {0.1.2-citation.1},
   year    = {2026},
   url     = {https://github.com/ulissesflores/mirofish-citation-edition},
-  doi     = {[inserta el DOI versionado emitido por Zenodo tras la primera release]},
+  doi     = {10.5281/zenodo.19189253},
   note    = {Fork multilingüe preparado para citación, curado por Ulisses Flores}
 }
 ```

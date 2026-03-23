@@ -1,7 +1,7 @@
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
-[![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-minted_on_first_archive-blue.svg)](./docs/CITATION-GUIDE.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
 [![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
@@ -42,7 +42,7 @@ MiroFish は upstream プロジェクトにより、多数のエージェント�
 ## 推奨される引用ワークフロー
 
 - `CITATION.cff` が有効になったら GitHub の “Cite this repository” を使用してください。
-- 最初の Zenodo アーカイブ後に、発行された version DOI を main ブランチのドキュメントと引用メタデータに反映してください。
+- このアーカイブ済み版を引用する際は、version DOI `10.5281/zenodo.19189253` を使用してください。
 - 研究で実際に使用した多言語引用版を正確に示したい場合は、この fork のアーカイブ済み release を引用してください。
 - 元の著者性、元実装、upstream 側の革新について述べる場合は、MiroFish の upstream リポジトリにも言及または追加引用してください。
 
@@ -72,7 +72,8 @@ MiroFish は upstream プロジェクトにより、多数のエージェント�
 - 引用版バージョン: `0.1.2-citation.1`
 - release タグ: `v0.1.2-citation.1`
 - upstream から保持している内部パッケージ manifest バージョン: `0.1.0`
-- DOI 状態: この release に対する Zenodo 登録待ち
+- version DOI: `10.5281/zenodo.19189253`
+- Zenodo record: `https://zenodo.org/records/19189253`
 - upstream から保持されるライセンス: AGPL-3.0
 
 ## クイックリンク

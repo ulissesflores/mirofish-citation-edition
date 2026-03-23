@@ -27,6 +27,5 @@ Based on upstream MiroFish **v0.1.2** at `https://github.com/666ghj/MiroFish`, p
 
 ### Pending updates
 
-- Record the minted version DOI in main-branch documentation after the first Zenodo archive.
 - Confirm or update the fork URL `https://github.com/ulissesflores/mirofish-citation-edition` if the repository slug changes.
 - Update the changelog whenever code-level modifications, dependency changes, or packaging changes are introduced.

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this citation edition, cite the archived Zenodo release once minted and acknowledge the upstream MiroFish project in your text when original authorship matters."
+title: "MiroFish Citation Edition"
+abstract: "Unofficial, multilingual, citation-ready editorial fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-discoverability documentation."
+type: software
+authors:
+  - name: "BaiFu (GitHub: 666ghj)"
+contact:
+  - family-names: "Flores"
+    given-names: "Ulisses"
+    website: "https://www.ulissesflores.com"
+repository-code: "https://github.com/ulissesflores/mirofish-citation-edition"
+url: "https://github.com/ulissesflores/mirofish-citation-edition"
+version: "0.1.2-citation.1"
+date-released: "2026-03-23"
+license: AGPL-3.0-only
+keywords:
+  - MiroFish
+  - multi-agent systems
+  - swarm intelligence
+  - software citation
+  - Zenodo
+  - GitHub
+  - multilingual documentation
+  - research software
+references:
+  - type: software
+    authors:
+      - name: "BaiFu (GitHub: 666ghj)"
+    title: "MiroFish"
+    version: "v0.1.2"
+    url: "https://github.com/666ghj/MiroFish"

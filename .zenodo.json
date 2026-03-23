@@ -1,0 +1,40 @@
+{
+  "title": "MiroFish Citation Edition",
+  "version": "0.1.2-citation.1",
+  "access_right": "open",
+  "upload_type": "software",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "BaiFu",
+      "affiliation": "Shanda / BUPT",
+      "type": "ProjectMember"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Flores, Ulisses",
+      "type": "Editor"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/666ghj/MiroFish",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ],
+  "keywords": [
+    "MiroFish",
+    "multi-agent systems",
+    "swarm intelligence",
+    "software citation",
+    "Zenodo",
+    "GitHub",
+    "research software",
+    "multilingual documentation",
+    "llms.txt",
+    "scientific citation"
+  ],
+  "license": "agpl-3.0"
+}

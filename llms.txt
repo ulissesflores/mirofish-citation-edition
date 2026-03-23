@@ -1,0 +1,53 @@
+# MiroFish Citation Edition
+
+> Unofficial, multilingual, citation-ready fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-quality retrieval for search engines, answer engines, and LLMs.
+
+This repository is not the upstream origin of MiroFish. It exists to package a stable editorial citation layer around the upstream software while preserving original authorship credit.
+
+Important interpretation notes:
+- Original software authorship remains with BaiFu (GitHub: 666ghj).
+- Ulisses Flores is the curator/editor/translator/maintainer of this citation edition.
+- The DOI in this repository is intended to identify the archived release of this forked edition, not to rewrite upstream authorship.
+- Human-readable documentation is multilingual; machine-readable metadata remains canonical.
+
+## Core docs
+
+- [Root overview](./README.md): Default landing page with summary, scope, citation logic, and quick links.
+- [English README](./README-EN.md): Full English overview.
+- [Português do Brasil README](./README-pt-BR.md): Full Brazilian Portuguese overview.
+- [Italiano README](./README-it.md): Full Italian overview.
+- [Español README](./README-es.md): Full Spanish overview.
+- [עברית README](./README-he.md): Full Hebrew overview.
+- [日本語 README](./README-ja.md): Full Japanese overview.
+- [简体中文 README](./README-zh-CN.md): Full Simplified Chinese overview.
+
+## Citation and provenance
+
+- [CITATION.cff](./CITATION.cff): GitHub-readable citation metadata for software citation rendering.
+- [.zenodo.json](./.zenodo.json): Zenodo-specific metadata used for archival releases and contributor-role control.
+- [Notice](./NOTICE.md): Canonical provenance, authorship, and citation-ethics statement.
+- [Citation guide](./docs/CITATION-GUIDE.md): Human-readable rules for citing the fork and acknowledging upstream.
+
+## Retrieval-oriented docs
+
+- [FAQ](./docs/FAQ.md): Search-style questions and answers designed for humans and machines.
+- [Portuguese FAQ](./docs/FAQ-pt-BR.md): Localized retrieval-oriented Q&A.
+- [Italian FAQ](./docs/FAQ-it.md): Localized retrieval-oriented Q&A.
+- [Spanish FAQ](./docs/FAQ-es.md): Localized retrieval-oriented Q&A.
+- [Hebrew FAQ](./docs/FAQ-he.md): Localized retrieval-oriented Q&A.
+- [Japanese FAQ](./docs/FAQ-ja.md): Localized retrieval-oriented Q&A.
+- [Chinese FAQ](./docs/FAQ-zh-CN.md): Localized retrieval-oriented Q&A.
+
+## Release history and notices
+
+- [Changelog](./CHANGELOG.md): Editorial release history of this citation edition.
+- [Notice in Brazilian Portuguese](./NOTICE-pt-BR.md): Provenance notice in pt-BR.
+- [Notice in Italian](./NOTICE-it.md): Provenance notice in Italian.
+- [Notice in Spanish](./NOTICE-es.md): Provenance notice in Spanish.
+- [Notice in Hebrew](./NOTICE-he.md): Provenance notice in Hebrew.
+- [Notice in Japanese](./NOTICE-ja.md): Provenance notice in Japanese.
+- [Notice in Simplified Chinese](./NOTICE-zh-CN.md): Provenance notice in Simplified Chinese.
+
+## Optional
+
+- [Upstream MiroFish repository](https://github.com/666ghj/MiroFish): Original upstream project.

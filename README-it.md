@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-it-light.svg">
+  <img src="assets/brand/banner-it-dark.svg" width="100%" alt="MiroFish Citation Edition: un’edizione non ufficiale pensata per essere citata, con la paternità originale di BaiFu (666ghj) e dei collaboratori dell’upstream">
+</picture>
+
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
@@ -8,6 +13,18 @@
 
 > Fork non ufficiale, multilingue e pronto per la citazione scientifica di MiroFish, pensato per citazioni del software, archiviazione su Zenodo e massima chiarezza di reperibilità.
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | **Italiano** | [Español](./README-es.md) | [עברית](./README-he.md) | [日本語](./README-ja.md) | [简体中文](./README-zh-CN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-it-light.svg">
+  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quattro fatti letti dal repository: 7 lingue di documentazione, la licenza AGPL-3.0 ereditata dall’upstream, la versione v0.1.2 dell’upstream a cui l’edizione è ancorata e il DOI di versione di Zenodo 10.5281/zenodo.19189253 da citare">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/cite-light.gif">
+  <img src="assets/demo/cite-dark.gif" width="100%" alt="Terminale: uvx cffconvert --validate indica che i metadati di citazione sono validi per lo schema 1.2.0, e uvx cffconvert -f apalike stampa la citazione APA con il DOI di Zenodo">
+</picture></p>
+<p align="center"><sub>Registrazione del terminale dalla radice del repository: i metadati di citazione vengono validati e la citazione APA viene stampata. Richiede <code>uv</code>; registrato con vhs da <code>assets/demo/cite-*.tape</code>; il testo del terminale è in inglese.</sub></p>
+
 
 ## Che cos’è questo repository
 

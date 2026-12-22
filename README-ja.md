@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-ja-light.svg">
+  <img src="assets/brand/banner-ja-dark.svg" width="100%" alt="MiroFish Citation Edition: 引用されるための非公式版。原著作者は引き続き BaiFu (666ghj) と上流の貢献者です">
+</picture>
+
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
@@ -8,6 +13,18 @@
 
 > MiroFish のための非公式・多言語・学術引用対応 fork。ソフトウェア引用、Zenodo アーカイブ、検索・LLM での高い可読性を目的としています。
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | [Italiano](./README-it.md) | [Español](./README-es.md) | [עברית](./README-he.md) | **日本語** | [简体中文](./README-zh-CN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-ja-light.svg">
+  <img src="assets/brand/cards-ja-dark.svg" width="100%" alt="リポジトリから読み取った4つの事実：ドキュメント7言語、上流から継承した AGPL-3.0、この版が基準とする上流リリース v0.1.2、引用に使う Zenodo のバージョン DOI 10.5281/zenodo.19189253">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/cite-light.gif">
+  <img src="assets/demo/cite-dark.gif" width="100%" alt="ターミナル：uvx cffconvert --validate が引用メタデータをスキーマ 1.2.0 で有効と報告し、uvx cffconvert -f apalike が Zenodo の DOI 付きの APA 形式の引用を出力する">
+</picture></p>
+<p align="center"><sub>リポジトリのルートでのターミナル録画：引用メタデータを検証し、APA 形式の引用を出力します。<code>uv</code> が必要です。vhs で <code>assets/demo/cite-*.tape</code> から録画しました。ターミナルの文字は英語です。</sub></p>
+
 
 ## このリポジトリとは何か
 

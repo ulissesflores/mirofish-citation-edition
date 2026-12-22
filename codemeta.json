@@ -1,0 +1,45 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "MiroFish Citation Edition",
+  "description": "Unofficial, multilingual, citation-ready editorial fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-discoverability documentation.",
+  "codeRepository": "https://github.com/ulissesflores/mirofish-citation-edition",
+  "license": "https://spdx.org/licenses/AGPL-3.0-only",
+  "version": "0.1.2-citation.1",
+  "identifier": "https://doi.org/10.5281/zenodo.19189253",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "BaiFu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Shanda / BUPT"
+      }
+    }
+  ],
+  "editor": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-6034-7765",
+      "givenName": "Carlos Ulisses",
+      "familyName": "Flores",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Codex Hash Research Laboratory"
+      }
+    }
+  ],
+  "isBasedOn": "https://github.com/666ghj/MiroFish",
+  "keywords": [
+    "MiroFish",
+    "multi-agent systems",
+    "swarm intelligence",
+    "software citation",
+    "Zenodo",
+    "GitHub",
+    "research software",
+    "multilingual documentation",
+    "llms.txt",
+    "scientific citation"
+  ]
+}

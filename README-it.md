@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-it-light.svg">
-  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quattro fatti letti dal repository: 7 lingue di documentazione, la licenza AGPL-3.0 mantenuta dall’upstream, la versione v0.1.2 dell’upstream a cui l’edizione è ancorata e il DOI di versione di Zenodo 10.5281/zenodo.19189253 da citare">
+  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quattro fatti letti dal repository: 7 lingue di documentazione, la licenza AGPL-3.0 ereditata dall’upstream, la versione v0.1.2 dell’upstream a cui l’edizione è ancorata e il DOI di versione di Zenodo 10.5281/zenodo.19189253 da citare">
 </picture>
 
 <p align="center"><picture>

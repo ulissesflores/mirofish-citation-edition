@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-zh-CN-light.svg">
-  <img src="assets/brand/banner-zh-CN-dark.svg" width="100%" alt="MiroFish Citation Edition：为被引用而生的非官方版本，原始作者身份仍属于 BaiFu (666ghj) 及上游贡献者">
+  <img src="assets/brand/banner-zh-CN-dark.svg" width="100%" alt="MiroFish Citation Edition：为被引用而生的非官方版本，原作者仍为 BaiFu (666ghj) 及上游贡献者">
 </picture>
 
 # MiroFish Citation Edition

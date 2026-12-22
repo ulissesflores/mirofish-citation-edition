@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-he-light.svg">
-  <img src="assets/brand/banner-he-dark.svg" width="100%" alt="MiroFish Citation Edition: מהדורה לא רשמית שנוצרה כדי לצטט, כשהכתיבה המקורית נשארת של BaiFu (666ghj) ושל תורמי ה-upstream">
+  <img src="assets/brand/banner-he-dark.svg" width="100%" alt="MiroFish Citation Edition: מהדורה לא רשמית שנועדה לציטוט, כשהיצירה המקורית נשארת מיוחסת ל- BaiFu (666ghj) ושל תורמי ה-upstream">
 </picture>
 
 # MiroFish Citation Edition
@@ -21,7 +21,7 @@
 
 <p align="center"><picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/demo/cite-light.gif">
-  <img src="assets/demo/cite-dark.gif" width="100%" alt="מסוף: uvx cffconvert --validate מדווח שמטא-נתוני הציטוט תקינים לסכמה 1.2.0, ו-uvx cffconvert -f apalike מדפיס את הציטוט בסגנון APA עם ה-DOI של Zenodo">
+  <img src="assets/demo/cite-dark.gif" width="100%" alt="מסוף: uvx cffconvert --validate מדווח שמטא-נתוני הציטוט תואמים לסכמה בגרסה 1.2.0, ו-uvx cffconvert -f apalike מדפיס את הציטוט בסגנון APA עם ה-DOI של Zenodo">
 </picture></p>
 <p align="center"><sub>הקלטת מסוף משורש המאגר: מטא-נתוני הציטוט מאומתים והציטוט בסגנון APA מודפס. דורש <code>uv</code>; הוקלט עם vhs מתוך <code>assets/demo/cite-*.tape</code>; הטקסט במסוף באנגלית.</sub></p>
 

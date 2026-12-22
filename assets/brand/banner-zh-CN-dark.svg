@@ -1850,7 +1850,7 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- 原始作者身份仍属于 BaiFu (666ghj) 及上游贡献者。 -->
+    <!-- 原作者仍为 BaiFu (666ghj) 及上游贡献者。 -->
     <g style="fill: #6ea8fe" transform="translate(64 228) scale(0.17 -0.17)">
      <defs>
       <path id="HiraKakuProN-W3-76a" d="M 2618 3968 
@@ -1913,76 +1913,6 @@ C 2093 806 1792 454 1286 45
 C 1427 -45 1504 -109 1600 -237 
 C 2061 160 2406 582 2758 1210 
 L 2387 1382 
-z
-" transform="scale(0.015625)"/>
-      <path id="HiraKakuProN-W3-89d" d="M 2650 2605 
-C 2752 2637 2835 2650 3053 2669 
-C 4205 2771 4474 2803 5510 2944 
-C 5619 2726 5651 2662 5773 2394 
-L 6138 2611 
-C 5741 3379 5542 3706 4986 4461 
-L 4634 4282 
-C 4992 3827 5126 3629 5338 3270 
-C 4531 3168 4390 3155 3469 3078 
-C 3808 3834 3936 4147 4070 4531 
-C 4250 5082 4250 5082 4314 5222 
-L 3827 5344 
-C 3782 4902 3488 4026 3046 3053 
-C 2957 3053 2861 3046 2822 3046 
-C 2707 3046 2643 3053 2554 3059 
-L 2650 2605 
-z
-M 1581 4019 
-C 1658 4397 1709 4685 1747 4902 
-C 1779 5101 1786 5158 1818 5274 
-L 1357 5318 
-C 1363 5286 1363 5261 1363 5242 
-C 1363 4992 1306 4576 1190 4019 
-L 915 4019 
-C 704 4019 557 4032 390 4058 
-L 390 3622 
-C 550 3648 710 3661 902 3661 
-L 1114 3661 
-C 947 2944 774 2426 531 1882 
-C 986 1606 1171 1478 1485 1222 
-C 1184 723 858 378 307 -26 
-C 429 -115 512 -205 602 -339 
-C 1165 90 1466 422 1786 960 
-C 2022 742 2131 621 2400 307 
-L 2656 659 
-C 2336 992 2208 1120 1978 1318 
-C 2214 1830 2355 2323 2464 3034 
-C 2509 3315 2509 3315 2579 4045 
-C 2445 4026 2285 4019 1990 4019 
-L 1581 4019 
-z
-M 2157 3661 
-C 2054 2643 1933 2131 1670 1568 
-C 1466 1722 1350 1798 1005 2035 
-C 1210 2547 1376 3104 1504 3661 
-L 2157 3661 
-z
-M 3366 -109 
-L 5261 -109 
-L 5261 -480 
-L 5702 -480 
-C 5670 -326 5664 -154 5664 186 
-L 5664 1792 
-C 5664 1888 5677 2106 5696 2208 
-C 5574 2189 5395 2182 5088 2182 
-L 3514 2182 
-C 3277 2182 3098 2189 2944 2208 
-C 2963 2061 2970 1882 2970 1613 
-L 2970 90 
-C 2970 -179 2963 -346 2944 -480 
-L 3366 -480 
-L 3366 -109 
-z
-M 3366 1818 
-L 5261 1818 
-L 5261 256 
-L 3366 256 
-L 3366 1818 
 z
 " transform="scale(0.015625)"/>
       <path id="HiraKakuProN-W3-85e" d="M 3539 3962 
@@ -2098,120 +2028,6 @@ L 2150 198
 L 2150 954 
 z
 " transform="scale(0.015625)"/>
-      <path id="HiraKakuProN-W3-a0e" d="M 4538 243 
-C 4538 96 4480 64 4218 64 
-C 3930 64 3667 83 3290 128 
-C 3354 -38 3379 -141 3386 -294 
-C 3744 -314 4019 -320 4230 -320 
-C 4781 -320 4928 -224 4928 141 
-L 4928 2010 
-C 5165 2227 5318 2374 5427 2502 
-C 5818 2944 5818 2944 5830 2957 
-C 5914 3066 5990 3142 6035 3181 
-L 5709 3469 
-C 5581 3226 5344 2938 4928 2522 
-L 4928 4186 
-C 4928 4435 4934 4595 4954 4768 
-C 4800 4749 4666 4742 4397 4742 
-L 3021 4742 
-C 3136 4902 3219 5043 3373 5318 
-L 2938 5408 
-C 2842 5146 2733 4934 2598 4742 
-L 1990 4742 
-C 1734 4742 1606 4749 1453 4768 
-C 1466 4576 1472 4422 1472 4205 
-L 1472 1786 
-C 1088 1760 781 1747 672 1747 
-C 634 1747 602 1747 538 1747 
-L 621 1325 
-C 736 1344 845 1357 1011 1376 
-C 2080 1466 3219 1600 4006 1728 
-C 2918 928 1805 378 512 0 
-C 621 -102 704 -224 774 -371 
-C 2214 128 3501 826 4538 1670 
-L 4538 243 
-z
-M 4499 2118 
-C 3686 1990 3686 1990 1869 1818 
-L 1869 2547 
-L 4538 2547 
-L 4538 2150 
-L 4499 2118 
-z
-M 1869 3462 
-L 4538 3462 
-L 4538 2874 
-L 1869 2874 
-L 1869 3462 
-z
-M 4538 3789 
-L 1869 3789 
-L 1869 4403 
-L 4538 4403 
-L 4538 3789 
-z
-" transform="scale(0.015625)"/>
-      <path id="HiraKakuProN-W3-37e8" d="M 3194 2502 
-C 3155 1837 3053 1434 2829 1011 
-C 2573 538 2246 230 1626 -115 
-C 1760 -224 1830 -301 1920 -442 
-C 2298 -211 2502 -51 2720 179 
-C 3104 582 3366 1101 3501 1728 
-C 3546 1965 3546 1965 3590 2502 
-L 4896 2502 
-C 4858 1434 4813 928 4730 518 
-C 4653 128 4595 70 4333 70 
-C 4147 70 3968 90 3661 134 
-C 3712 -26 3731 -128 3738 -275 
-C 3994 -294 4173 -301 4320 -301 
-C 4685 -301 4838 -243 4947 -77 
-C 5094 147 5197 742 5248 1664 
-C 5274 2157 5274 2157 5293 2586 
-C 5299 2694 5306 2797 5325 2886 
-C 5197 2867 5062 2861 4806 2861 
-L 2861 2861 
-C 2586 2861 2426 2867 2285 2893 
-L 2285 2470 
-C 2413 2490 2592 2502 2829 2502 
-L 3194 2502 
-z
-M 973 275 
-C 973 -19 960 -237 928 -493 
-L 1421 -493 
-C 1395 -256 1382 -26 1382 256 
-L 1382 3776 
-C 1638 4320 1702 4480 1843 4915 
-C 1901 5107 1920 5158 1958 5267 
-L 1510 5382 
-C 1472 5101 1408 4877 1267 4499 
-C 986 3750 614 3123 147 2605 
-C 262 2496 320 2419 416 2253 
-C 704 2618 864 2874 992 3168 
-C 973 2835 973 2707 973 2400 
-L 973 275 
-z
-M 2867 4826 
-C 2829 4678 2771 4531 2675 4352 
-C 2349 3725 2042 3354 1517 2938 
-C 1632 2822 1677 2758 1760 2586 
-C 2022 2810 2170 2950 2342 3155 
-C 2566 3418 2842 3834 3008 4154 
-C 3200 4518 3213 4550 3283 4653 
-L 2867 4826 
-z
-M 3827 5190 
-C 3482 5197 3482 5197 3379 5216 
-L 3379 4813 
-C 3475 4832 3629 4838 3814 4838 
-L 4282 4838 
-C 4736 3776 5114 3283 5984 2643 
-C 6061 2803 6131 2906 6240 3008 
-C 5510 3514 5094 3974 4781 4640 
-C 4666 4883 4627 4998 4576 5216 
-C 4499 5197 4365 5190 4141 5190 
-L 3827 5190 
-z
-" transform="scale(0.015625)"/>
       <path id="HiraKakuProN-W3-1014" d="M 5427 2752 
 C 5370 1696 5318 1216 5197 634 
 C 5107 218 4998 109 4653 109 
@@ -2257,130 +2073,6 @@ C 307 2502 352 2432 435 2259
 C 666 2541 774 2714 1005 3149 
 C 992 2867 986 2637 986 2202 
 L 986 390 
-z
-" transform="scale(0.015625)"/>
-      <path id="HiraKakuProN-W3-b10" d="M 3398 544 
-C 2918 499 2669 486 2438 486 
-C 2291 486 2202 486 2099 499 
-L 2170 115 
-C 2234 128 2298 141 2426 147 
-C 3251 198 3878 282 4736 435 
-C 4838 301 4896 218 4992 51 
-L 5274 262 
-C 5030 595 4794 864 4525 1094 
-L 4262 922 
-C 4384 819 4416 781 4518 685 
-C 4282 640 4096 614 3757 582 
-L 3757 1146 
-L 5472 1146 
-L 5472 70 
-C 5472 -70 5427 -109 5261 -109 
-C 5030 -109 4826 -96 4557 -58 
-C 4602 -198 4621 -282 4634 -429 
-C 4870 -442 5082 -448 5248 -448 
-C 5728 -448 5856 -346 5856 19 
-L 5856 909 
-C 5856 1165 5862 1331 5882 1491 
-C 5709 1472 5555 1466 5267 1466 
-L 3757 1466 
-L 3757 1850 
-L 4973 1850 
-C 5254 1850 5312 1850 5491 1830 
-C 5472 1958 5472 2010 5472 2214 
-L 5472 2554 
-C 5472 2765 5472 2790 5491 2950 
-C 5344 2938 5235 2931 4973 2931 
-L 3757 2931 
-L 3757 3341 
-C 4352 3398 4614 3430 5318 3558 
-L 5043 3853 
-C 4563 3699 3162 3558 2067 3558 
-C 2010 3558 1856 3558 1658 3565 
-C 1741 3437 1773 3373 1818 3245 
-C 2374 3251 2842 3277 3398 3315 
-L 3398 2931 
-L 2323 2931 
-C 2016 2931 1939 2931 1792 2950 
-C 1811 2784 1811 2765 1811 2560 
-L 1811 2214 
-C 1811 2067 1805 1978 1792 1830 
-C 1958 1850 2029 1850 2304 1850 
-L 3398 1850 
-L 3398 1466 
-L 2106 1466 
-C 1798 1466 1658 1472 1491 1491 
-C 1504 1370 1510 1235 1510 960 
-L 1510 160 
-C 1510 -90 1504 -275 1478 -480 
-L 1926 -480 
-C 1907 -314 1901 -160 1901 122 
-L 1901 1146 
-L 3398 1146 
-L 3398 544 
-z
-M 3398 2637 
-L 3398 2144 
-L 2182 2144 
-L 2182 2637 
-L 3398 2637 
-z
-M 3757 2144 
-L 3757 2637 
-L 5094 2637 
-L 5094 2144 
-L 3757 2144 
-z
-M 5088 3930 
-C 5357 3930 5530 3923 5728 3910 
-C 5715 4058 5709 4160 5709 4326 
-L 5709 4698 
-C 5709 4864 5715 4979 5728 5126 
-C 5542 5107 5376 5101 5056 5101 
-L 1683 5101 
-C 1338 5101 1146 5107 902 5126 
-C 928 4934 934 4762 934 4499 
-C 934 1907 768 774 256 -122 
-C 384 -211 467 -288 595 -448 
-C 832 26 960 384 1075 928 
-C 1229 1619 1293 2400 1325 3930 
-L 5088 3930 
-z
-M 1325 4256 
-L 1325 4768 
-L 5325 4768 
-L 5325 4256 
-L 1325 4256 
-z
-" transform="scale(0.015625)"/>
-      <path id="HiraKakuProN-W3-100b" d="M 3091 4614 
-L 3091 2970 
-L 1197 2970 
-C 922 2970 749 2982 474 3014 
-L 474 2528 
-C 717 2560 941 2573 1197 2573 
-L 3091 2573 
-L 3091 198 
-C 3091 32 3053 6 2835 6 
-C 2630 6 2304 38 1971 90 
-C 2022 -45 2054 -186 2074 -352 
-C 2349 -378 2547 -390 2778 -390 
-C 3405 -390 3526 -307 3526 134 
-L 3526 2573 
-L 5229 2573 
-C 5504 2573 5741 2560 5978 2528 
-L 5978 3014 
-C 5798 2989 5523 2970 5229 2970 
-L 3526 2970 
-L 3526 4614 
-L 4896 4614 
-C 5197 4614 5395 4602 5574 4582 
-L 5574 5050 
-C 5402 5024 5216 5011 4896 5011 
-L 1555 5011 
-C 1242 5011 1037 5024 870 5050 
-L 870 4582 
-C 1050 4608 1242 4614 1555 4614 
-L 3091 4614 
 z
 " transform="scale(0.015625)"/>
       <path id="DejaVuSans-25" d="M 1259 2228 
@@ -2973,37 +2665,33 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#HiraKakuProN-W3-76a"/>
-     <use xlink:href="#HiraKakuProN-W3-89d" transform="translate(100 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-85e" transform="translate(200 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-900" transform="translate(300 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-a0e" transform="translate(400 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-37e8" transform="translate(500 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-1014" transform="translate(600 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-b10" transform="translate(700 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-100b" transform="translate(800 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(900 0)"/>
-     <use xlink:href="#DejaVuSans-25" transform="translate(931.78125 0)"/>
-     <use xlink:href="#DejaVuSans-44" transform="translate(1000.390625 0)"/>
-     <use xlink:href="#DejaVuSans-4c" transform="translate(1061.671875 0)"/>
-     <use xlink:href="#DejaVuSans-29" transform="translate(1089.453125 0)"/>
-     <use xlink:href="#DejaVuSans-58" transform="translate(1141.5 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(1204.875 0)"/>
-     <use xlink:href="#DejaVuSans-b" transform="translate(1236.65625 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(1275.671875 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(1339.296875 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(1402.921875 0)"/>
-     <use xlink:href="#DejaVuSans-4a" transform="translate(1466.546875 0)"/>
-     <use xlink:href="#DejaVuSans-4b" transform="translate(1530.03125 0)"/>
-     <use xlink:href="#DejaVuSans-4d" transform="translate(1593.40625 0)"/>
-     <use xlink:href="#DejaVuSans-c" transform="translate(1621.1875 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(1660.203125 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-674" transform="translate(1691.984375 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-9cd" transform="translate(1791.984375 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-155f" transform="translate(1891.984375 0)"/>
-     <use xlink:href="#STHeitiSC-Medium-114e" transform="translate(1991.984375 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-759" transform="translate(2091.984375 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-900" transform="translate(2191.984375 0)"/>
-     <use xlink:href="#HiraKakuProN-W3-27b" transform="translate(2291.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-85e" transform="translate(100 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-900" transform="translate(200 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-1014" transform="translate(300 0)"/>
+     <use xlink:href="#STHeitiSC-Medium-127" transform="translate(400 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(500 0)"/>
+     <use xlink:href="#DejaVuSans-25" transform="translate(531.78125 0)"/>
+     <use xlink:href="#DejaVuSans-44" transform="translate(600.390625 0)"/>
+     <use xlink:href="#DejaVuSans-4c" transform="translate(661.671875 0)"/>
+     <use xlink:href="#DejaVuSans-29" transform="translate(689.453125 0)"/>
+     <use xlink:href="#DejaVuSans-58" transform="translate(741.5 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(804.875 0)"/>
+     <use xlink:href="#DejaVuSans-b" transform="translate(836.65625 0)"/>
+     <use xlink:href="#DejaVuSans-19" transform="translate(875.671875 0)"/>
+     <use xlink:href="#DejaVuSans-19" transform="translate(939.296875 0)"/>
+     <use xlink:href="#DejaVuSans-19" transform="translate(1002.921875 0)"/>
+     <use xlink:href="#DejaVuSans-4a" transform="translate(1066.546875 0)"/>
+     <use xlink:href="#DejaVuSans-4b" transform="translate(1130.03125 0)"/>
+     <use xlink:href="#DejaVuSans-4d" transform="translate(1193.40625 0)"/>
+     <use xlink:href="#DejaVuSans-c" transform="translate(1221.1875 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1260.203125 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-674" transform="translate(1291.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-9cd" transform="translate(1391.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-155f" transform="translate(1491.984375 0)"/>
+     <use xlink:href="#STHeitiSC-Medium-114e" transform="translate(1591.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-759" transform="translate(1691.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-900" transform="translate(1791.984375 0)"/>
+     <use xlink:href="#HiraKakuProN-W3-27b" transform="translate(1891.984375 0)"/>
     </g>
    </g>
    <g id="text_5">

@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-es-light.svg">
-  <img src="assets/brand/banner-es-dark.svg" width="100%" alt="MiroFish Citation Edition: una edición no oficial hecha para citarse, con la autoría original en BaiFu (666ghj) y los colaboradores del upstream">
+  <img src="assets/brand/banner-es-dark.svg" width="100%" alt="MiroFish Citation Edition: una edición no oficial hecha para citarse, con la autoría original de BaiFu (666ghj) y de los colaboradores del upstream">
 </picture>
 
 # MiroFish Citation Edition
@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-es-light.svg">
-  <img src="assets/brand/cards-es-dark.svg" width="100%" alt="Cuatro datos leídos del repositorio: 7 idiomas de documentación, la licencia AGPL-3.0 mantenida del upstream, la versión v0.1.2 del upstream a la que se ancla la edición y el DOI de versión de Zenodo 10.5281/zenodo.19189253 para citar">
+  <img src="assets/brand/cards-es-dark.svg" width="100%" alt="Cuatro datos leídos del repositorio: 7 idiomas de documentación, la licencia AGPL-3.0 heredada del upstream, la versión v0.1.2 del upstream a la que se ancla la edición y el DOI de versión de Zenodo 10.5281/zenodo.19189253 para citar">
 </picture>
 
 <p align="center"><picture>

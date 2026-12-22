@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-ja-light.svg">
-  <img src="assets/brand/banner-ja-dark.svg" width="100%" alt="MiroFish Citation Edition: 引用されるための非公式版。原著作者は BaiFu (666ghj) と上流の貢献者に帰属します">
+  <img src="assets/brand/banner-ja-dark.svg" width="100%" alt="MiroFish Citation Edition: 引用されるための非公式版。原著作者は引き続き BaiFu (666ghj) と上流の貢献者です">
 </picture>
 
 # MiroFish Citation Edition

@@ -176,7 +176,7 @@ LANGS = {
                 "Inglês, português (Brasil), espanhol,\nitaliano, hebraico, japonês e chinês.",
             ),
             ("LICENÇA", "Mantida do upstream; a atribuição\nestá em NOTICE."),
-            ("ÂNCORA DO UPSTREAM", "Edição {edition},\nlida do CITATION.cff."),
+            ("VERSÃO BASE DO UPSTREAM", "Edição {edition},\nlida do CITATION.cff."),
             ("REGISTRO NO ZENODO", "DOI da versão {doi}:\ncite este para a edição."),
         ),
     },
@@ -191,7 +191,7 @@ LANGS = {
         "cards": (
             ("IDIOMAS", "Inglés, portugués (Brasil), español,\nitaliano, hebreo, japonés y chino."),
             ("LICENCIA", "Se mantiene la del upstream; la\natribución está en NOTICE."),
-            ("ANCLA DEL UPSTREAM", "Edición {edition},\nleída de CITATION.cff."),
+            ("VERSIÓN BASE DEL UPSTREAM", "Edición {edition},\nleída de CITATION.cff."),
             ("REGISTRO DE ZENODO", "DOI de la versión {doi}:\ncítalo para esta edición."),
         ),
     },
@@ -202,14 +202,14 @@ LANGS = {
         "title": ("MiroFish Citation Edition", "pensata per essere citata, crediti intatti."),
         "thesis": "La paternità originale resta di BaiFu (666ghj) e dei collaboratori dell'upstream.",
         "sub": "Versione upstream v{up} · DOI di Zenodo {doi} · {n} lingue",
-        "hero": "lingue della documentazione:\nLEGGIMI, avviso, changelog,\nguida alla citazione e FAQ",
+        "hero": "lingue della documentazione:\nREADME, avviso, changelog,\nguida alla citazione e FAQ",
         "cards": (
             (
                 "LINGUE",
                 "Inglese, portoghese (Brasile), spagnolo,\nitaliano, ebraico, giapponese e cinese.",
             ),
-            ("LICENZA", "Mantenuta dall'upstream; l'attribuzione\nè in NOTICE."),
-            ("ANCORA DELL'UPSTREAM", "Edizione {edition},\nletta da CITATION.cff."),
+            ("LICENZA", "Ereditata dall'upstream; l'attribuzione\nè in NOTICE."),
+            ("VERSIONE UPSTREAM DI BASE", "Edizione {edition},\nletta da CITATION.cff."),
             ("RECORD DI ZENODO", "DOI della versione {doi}:\nda citare per questa edizione."),
         ),
     },
@@ -217,14 +217,14 @@ LANGS = {
         "dec": ".",
         "rtl": True,
         "kicker": "מהדורת ציטוט לא רשמית של MIROFISH · AGPL-3.0",
-        "title": ("MiroFish Citation Edition", "נוצרה כדי לצטט, עם שמירת הקרדיט."),
-        "thesis": "הכתיבה המקורית נשארת של BaiFu (666ghj) ושל תורמי ה-upstream.",
+        "title": ("MiroFish Citation Edition", "נועדה לציטוט, עם שמירת הקרדיט."),
+        "thesis": "היצירה המקורית נשארת מיוחסת ל-BaiFu (666ghj) ולתורמי ה-upstream.",
         "sub": "גרסת upstream v{up} · DOI של Zenodo {doi} · {n} שפות",
-        "hero": "שפות התיעוד: קובץ קריאה,\nהודעה, changelog,\nמדריך ציטוט ושאלות נפוצות",
+        "hero": "שפות התיעוד: קובץ README,\nהודעה, changelog,\nמדריך ציטוט ושאלות נפוצות",
         "cards": (
             ("שפות", "אנגלית, פורטוגזית (ברזיל), ספרדית,\nאיטלקית, עברית, יפנית וסינית."),
             ("רישיון", "נשמר מה-upstream; הייחוס\nנמצא ב-NOTICE."),
-            ("עוגן גרסת upstream", "מהדורה {edition},\nנקראת מ-CITATION.cff."),
+            ("גרסת upstream בסיס", "מהדורה {edition},\nנקראת מ-CITATION.cff."),
             ("רשומת Zenodo", "DOI של הגרסה {doi}:\nזה שמצטטים עבור מהדורה זו."),
         ),
     },
@@ -233,9 +233,9 @@ LANGS = {
         "rtl": False,
         "kicker": "MIROFISH の非公式引用版 · AGPL-3.0",
         "title": ("MiroFish Citation Edition", "引用されるために。クレジットはそのまま。"),
-        "thesis": "原著作者は BaiFu (666ghj) と上流の貢献者に帰属します。",
+        "thesis": "原著作者は引き続き BaiFu (666ghj) と上流の貢献者です。",
         "sub": "上流リリース v{up} · Zenodo DOI {doi} · {n} 言語",
-        "hero": "ドキュメントの言語：\nREADME、通知、変更履歴、\n引用ガイド、FAQ",
+        "hero": "ドキュメントの言語：\nREADME、NOTICE、変更履歴、\n引用ガイド、FAQ",
         "cards": (
             (
                 "言語",
@@ -251,13 +251,13 @@ LANGS = {
         "rtl": False,
         "kicker": "MIROFISH 非官方引用版 · AGPL-3.0",
         "title": ("MiroFish Citation Edition", "为被引用而生，署名保持不变。"),
-        "thesis": "原始作者身份仍属于 BaiFu (666ghj) 及上游贡献者。",
+        "thesis": "原作者仍为 BaiFu (666ghj) 及上游贡献者。",
         "sub": "上游版本 v{up} · Zenodo DOI {doi} · {n} 种语言",
         "hero": "文档语言：\nREADME、声明、变更日志、\n引用指南和常见问题",
         "cards": (
             ("语言", "英语、葡萄牙语（巴西）、西班牙语、\n意大利语、希伯来语、日语和中文。"),
             ("许可证", "沿用上游；署名信息\n在 NOTICE 中。"),
-            ("上游版本锚点", "版本 {edition}，\n读取自 CITATION.cff。"),
+            ("所基于的上游版本", "版本 {edition}，\n读取自 CITATION.cff。"),
             ("ZENODO 记录", "版本 DOI {doi}：\n引用本版时使用。"),
         ),
     },
@@ -482,18 +482,20 @@ def banner(lang, theme, t, nums):
     c.rect(0, 312, 1280, 8, fc=t["accent"], ec="none")
     mark(c, t, 64, 268)
     c.text(150, 266, L["kicker"], maxw=700, color=t["muted"], fontsize=13, va="center")
+    hero = nums.get("hero")
+    wide = 820 if hero else 1150
     bold = {"color": t["ink"], "fontsize": 40, "fontweight": "bold"}
-    c.text(64, 206, L["title"][0], maxw=820, **bold)
-    c.text(64, 150, L["title"][1], maxw=820, **bold)
-    c.text(64, 92, L["thesis"], maxw=820, color=t["accent"], fontsize=17)
-    c.text(64, 52, L["sub"].format(**nums["sub"]), maxw=820, color=t["muted"], fontsize=13)
-    hero = nums["hero"]
-    c.box(930, 52, 286, 216, 10, fc=t["card"], ec=t["line"], lw=1)
-    c.text(954, 196, hero["value"], maxw=240, color=t["accent"], fontsize=54, fontweight="bold")
-    c.text(954, 150, L["hero"], maxw=240, color=t["ink"], fontsize=14, va="top")
-    if hero.get("bar") is not None:
-        c.box(954, 72, 238, 14, 4, fc=t["line"], ec="none")
-        c.box(954, 72, max(238 * hero["bar"], 8), 14, 4, fc=t["accent"], ec="none")
+    c.text(64, 206, L["title"][0], maxw=wide, **bold)
+    c.text(64, 150, L["title"][1], maxw=wide, **bold)
+    c.text(64, 92, L["thesis"], maxw=wide, color=t["accent"], fontsize=17)
+    c.text(64, 52, L["sub"].format(**nums["sub"]), maxw=wide, color=t["muted"], fontsize=13)
+    if hero:
+        c.box(930, 52, 286, 216, 10, fc=t["card"], ec=t["line"], lw=1)
+        c.text(954, 196, hero["value"], maxw=240, color=t["accent"], fontsize=54, fontweight="bold")
+        c.text(954, 150, L["hero"], maxw=240, color=t["ink"], fontsize=14, va="top")
+        if hero.get("bar") is not None:
+            c.box(954, 72, 238, 14, 4, fc=t["line"], ec="none")
+            c.box(954, 72, max(238 * hero["bar"], 8), 14, 4, fc=t["accent"], ec="none")
     c.save(stem("banner", lang, theme), t["bg"])
 
 
@@ -541,11 +543,13 @@ def main():
     for lang in LANGS:
         for theme, t in themes().items():
             banner(lang, theme, t, nums_by_lang[lang])
-            cards(lang, theme, t, nums_by_lang[lang])
+            if globals().get("CARDS", True):
+                cards(lang, theme, t, nums_by_lang[lang])
     write_sheet = globals().get("sheet")
     if write_sheet:
         write_sheet()
-    print(f"drew {len(LANGS) * 4} pictures in {OUT}")
+    per_language = 4 if globals().get("CARDS", True) else 2
+    print(f"drew {len(LANGS) * per_language} pictures in {OUT}")
 
 
 if __name__ == "__main__":

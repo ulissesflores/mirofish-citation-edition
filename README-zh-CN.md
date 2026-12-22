@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-zh-CN-light.svg">
+  <img src="assets/brand/banner-zh-CN-dark.svg" width="100%" alt="MiroFish Citation Edition：为被引用而生的非官方版本，原始作者身份仍属于 BaiFu (666ghj) 及上游贡献者">
+</picture>
+
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
@@ -8,6 +13,18 @@
 
 > 面向学术引用的 MiroFish 非官方多语言 fork，重点服务于软件引用、Zenodo 归档，以及搜索与 LLM 的高可发现性。
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | [Italiano](./README-it.md) | [Español](./README-es.md) | [עברית](./README-he.md) | [日本語](./README-ja.md) | **简体中文**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-zh-CN-light.svg">
+  <img src="assets/brand/cards-zh-CN-dark.svg" width="100%" alt="从仓库读取的四项事实：7 种文档语言、沿用上游的 AGPL-3.0 许可证、本版所基于的上游版本 v0.1.2，以及引用时使用的 Zenodo 版本 DOI 10.5281/zenodo.19189253">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/cite-light.gif">
+  <img src="assets/demo/cite-dark.gif" width="100%" alt="终端：uvx cffconvert --validate 报告引用元数据符合 1.2.0 版模式，uvx cffconvert -f apalike 输出带 Zenodo DOI 的 APA 引用">
+</picture></p>
+<p align="center"><sub>在仓库根目录录制的终端画面：验证引用元数据并输出 APA 引用。需要 <code>uv</code>；用 vhs 依据 <code>assets/demo/cite-*.tape</code> 录制；终端文字为英文。</sub></p>
+
 
 ## 这个仓库是什么
 

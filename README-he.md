@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-he-light.svg">
+  <img src="assets/brand/banner-he-dark.svg" width="100%" alt="MiroFish Citation Edition: מהדורה לא רשמית שנוצרה כדי לצטט, כשהכתיבה המקורית נשארת של BaiFu (666ghj) ושל תורמי ה-upstream">
+</picture>
+
 # MiroFish Citation Edition
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
@@ -8,6 +13,18 @@
 
 > fork לא רשמי, רב־לשוני ומוכן לציטוט אקדמי של MiroFish, עם דגש על ציטוט תוכנה, ארכוב ב‑Zenodo ובהירות גבוהה לגילוי ואחזור.
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | [Italiano](./README-it.md) | [Español](./README-es.md) | **עברית** | [日本語](./README-ja.md) | [简体中文](./README-zh-CN.md)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-he-light.svg">
+  <img src="assets/brand/cards-he-dark.svg" width="100%" alt="ארבע עובדות שנקראו מהמאגר: 7 שפות תיעוד, רישיון AGPL-3.0 שנשמר מה-upstream, גרסת ה-upstream v0.1.2 שאליה המהדורה מעוגנת, ו-DOI הגרסה של Zenodo‏ 10.5281/zenodo.19189253 לציטוט">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/cite-light.gif">
+  <img src="assets/demo/cite-dark.gif" width="100%" alt="מסוף: uvx cffconvert --validate מדווח שמטא-נתוני הציטוט תקינים לסכמה 1.2.0, ו-uvx cffconvert -f apalike מדפיס את הציטוט בסגנון APA עם ה-DOI של Zenodo">
+</picture></p>
+<p align="center"><sub>הקלטת מסוף משורש המאגר: מטא-נתוני הציטוט מאומתים והציטוט בסגנון APA מודפס. דורש <code>uv</code>; הוקלט עם vhs מתוך <code>assets/demo/cite-*.tape</code>; הטקסט במסוף באנגלית.</sub></p>
+
 
 ## מהו המאגר הזה
 

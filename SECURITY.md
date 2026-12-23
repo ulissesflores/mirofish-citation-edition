@@ -1,6 +1,6 @@
 # Security policy
 
-This repository is an unofficial multilingual citation edition of an open-source multi-agent prediction engine. The engine is a web application: a Flask backend (port 5001) and a Vue frontend (port 3000), started by `docker-compose.yml` or `npm run dev` on the machine of whoever uses it. It accepts the documents a user uploads (kept in `backend/uploads/`) and sends their text to the language-model endpoint and to the Zep memory service named in `.env`. The API keys live only in that user's own `.env` file, which is never published: the repository ships `.env.example` with placeholders.
+This repository is an unofficial multilingual citation edition of an open-source multi-agent prediction engine. The engine is a web application: a Flask backend (port 5001) and a Vue frontend (port 3000), started by `npm run dev` on the machine of whoever uses it. It accepts the documents a user uploads (kept in `backend/uploads/`) and sends their text to the language-model endpoint and to the Zep memory service named in `.env`. The API keys live only in that user's own `.env` file, which is never published: the repository ships `.env.example` with placeholders.
 
 ## What counts as a security issue here
 
@@ -26,4 +26,4 @@ erratum or a new version, never by silently editing a sealed file.
 
 ## Supported versions
 
-Only the latest tagged release and the main branch is maintained, and only for the issues above.
+Only the latest tagged release and the main branch are maintained, and only for the issues above.

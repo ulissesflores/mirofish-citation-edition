@@ -57,7 +57,9 @@ The authorship of the software remains with **BaiFu (GitHub: 666ghj)** and the u
 - `docs/CITATION-GUIDE*.md`, `docs/FAQ*.md`, `CHANGELOG*.md`: guide, questions and history
 - `llms.txt`: a short map of the repository for language models
 - `_README.md`, `_README-EN.md`: the original upstream READMEs
-- `assets/`, `tests/`: the pictures, the recording and the test that ties them to the metadata
+- `assets/`, `tests/`: the pictures, the recording and a test
+
+`codemeta.json`, `assets/` and `tests/` came after the archived release and are not in it.
 
 ## Repository status
 
@@ -65,7 +67,7 @@ The authorship of the software remains with **BaiFu (GitHub: 666ghj)** and the u
 - This edition: `0.1.2-citation.1`, tag `v0.1.2-citation.1`
 - Package manifests keep the upstream version, `0.1.0`
 - Archived release: <https://doi.org/10.5281/zenodo.19189253>
-- Licence: AGPL-3.0, kept from upstream
+- Licence: AGPL-3.0, kept from upstream; CC-BY-4.0 where a file header says so
 
 ## Links
 

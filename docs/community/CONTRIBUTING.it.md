@@ -14,8 +14,7 @@ derivata dal progetto upstream (`666ghj/MiroFish`) sotto la GNU Affero General P
 
 - Un problema nel motore stesso (un bug, una funzionalità, un problema di sicurezza nel codice upstream): segnalalo upstream. Questa edizione
   non cambia il comportamento del motore.
-- Un problema in ciò che questa edizione aggiunge (i metadati di citazione, la documentazione tradotta, l'attribuzione in `NOTICE.md`,
-  la build del container): apri una issue o una pull request qui.
+- Un problema in ciò che questa edizione aggiunge (i metadati di citazione, la documentazione tradotta, l'attribuzione in `NOTICE.md`): apri una issue o una pull request qui.
 
 ## Configurazione
 

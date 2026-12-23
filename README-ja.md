@@ -57,7 +57,9 @@ GitHub の「Cite this repository」ボタンは [`CITATION.cff`](./CITATION.cff
 - `docs/CITATION-GUIDE*.md`、`docs/FAQ*.md`、`CHANGELOG*.md`：ガイド、質問、履歴
 - `llms.txt`：言語モデル向けの短いリポジトリ案内
 - `_README.md`、`_README-EN.md`：上流の元の README
-- `assets/`、`tests/`：図、録画、およびそれらをメタデータと照合するテスト
+- `assets/`、`tests/`：図、録画、テスト
+
+`codemeta.json`、`assets/`、`tests/` は保存されたリリースの後に追加したもので、そのリリースには含まれていません。
 
 ## リポジトリの状態
 
@@ -65,7 +67,7 @@ GitHub の「Cite this repository」ボタンは [`CITATION.cff`](./CITATION.cff
 - この版：`0.1.2-citation.1`、タグ `v0.1.2-citation.1`
 - パッケージのマニフェストは上流のバージョン `0.1.0` のまま
 - 保存されたリリース：<https://doi.org/10.5281/zenodo.19189253>
-- ライセンス：AGPL-3.0（上流から継承）
+- ライセンス：AGPL-3.0（上流から継承）。ヘッダーに記載があるファイルは CC-BY-4.0
 
 ## リンク
 

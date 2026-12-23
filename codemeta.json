@@ -10,11 +10,7 @@
   "author": [
     {
       "@type": "Person",
-      "name": "BaiFu",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Shanda / BUPT"
-      }
+      "name": "BaiFu"
     }
   ],
   "editor": [

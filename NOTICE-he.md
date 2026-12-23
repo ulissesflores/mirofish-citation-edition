@@ -12,7 +12,7 @@
 
 ## התרומה העריכתית של ה‑fork הזה
 
-ה‑fork הזה מוסיף תיעוד רב־לשוני, מטא־דאטה לציטוט, מדיניות release, FAQ, קובץ `llms.txt` וניסוחי מקור שנועדו לתמוך בציטוט אקדמי ובהפצה אחראית. התרומות העריכתיות הללו נאצרו על ידי **Ulisses Flores**.
+ה‑fork הזה מוסיף תיעוד רב־לשוני, מטא־דאטה לציטוט, מדיניות release, FAQ, קובץ `llms.txt` וניסוחי מקור שנועדו לתמוך בציטוט אקדמי ובהפצה אחראית. התרומות העריכתיות הללו נאצרו על ידי **Carlos Ulisses Flores**.
 
 ## מה ה‑fork הזה אינו טוען
 
@@ -35,4 +35,4 @@
 
 ## אוצר / מתחזק
 
-**Ulisses Flores** · https://www.ulissesflores.com
+**Carlos Ulisses Flores** · https://www.ulissesflores.com

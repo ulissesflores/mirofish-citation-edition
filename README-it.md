@@ -57,7 +57,9 @@ La paternità del software resta di **BaiFu (GitHub: 666ghj)** e dei collaborato
 - `docs/CITATION-GUIDE*.md`, `docs/FAQ*.md`, `CHANGELOG*.md`: guida, domande e cronologia
 - `llms.txt`: una breve mappa del repository per i modelli linguistici
 - `_README.md`, `_README-EN.md`: i README originali dell'upstream
-- `assets/`, `tests/`: le figure, la registrazione e il test che le lega ai metadati
+- `assets/`, `tests/`: le figure, la registrazione e un test
+
+`codemeta.json`, `assets/` e `tests/` sono successivi alla versione archiviata e non ne fanno parte.
 
 ## Stato del repository
 
@@ -65,7 +67,7 @@ La paternità del software resta di **BaiFu (GitHub: 666ghj)** e dei collaborato
 - Questa edizione: `0.1.2-citation.1`, tag `v0.1.2-citation.1`
 - I manifesti dei pacchetti mantengono la versione upstream, `0.1.0`
 - Versione archiviata: <https://doi.org/10.5281/zenodo.19189253>
-- Licenza: AGPL-3.0, ereditata dall'upstream
+- Licenza: AGPL-3.0, ereditata dall'upstream; CC-BY-4.0 dove lo indica l'intestazione del file
 
 ## Collegamenti
 

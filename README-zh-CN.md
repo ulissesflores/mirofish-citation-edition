@@ -57,7 +57,9 @@ GitHub 的“Cite this repository”按钮读取 [`CITATION.cff`](./CITATION.cff
 - `docs/CITATION-GUIDE*.md`、`docs/FAQ*.md`、`CHANGELOG*.md`：指南、问答和历史
 - `llms.txt`：供语言模型使用的仓库简图
 - `_README.md`、`_README-EN.md`：上游原来的 README
-- `assets/`、`tests/`：图片、录屏，以及将其与元数据核对的测试
+- `assets/`、`tests/`：图片、录屏和测试
+
+`codemeta.json`、`assets/`、`tests/` 是在存档版本之后添加的，不包含在其中。
 
 ## 仓库状态
 
@@ -65,7 +67,7 @@ GitHub 的“Cite this repository”按钮读取 [`CITATION.cff`](./CITATION.cff
 - 本版：`0.1.2-citation.1`，标签 `v0.1.2-citation.1`
 - 软件包清单保留上游版本 `0.1.0`
 - 存档版本：<https://doi.org/10.5281/zenodo.19189253>
-- 许可证：AGPL-3.0，沿用上游
+- 许可证：AGPL-3.0，沿用上游；文件头另有标注的为 CC-BY-4.0
 
 ## 链接
 

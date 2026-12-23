@@ -4,10 +4,6 @@
 
 Esta guía explica cómo citar este fork sin borrar la autoría original de MiroFish.
 
-## Qué debe citarse
-
-El objeto principal a citar en este repositorio es la release archivada de este fork una vez que Zenodo haya generado un DOI real. Antes de eso, el repositorio puede mostrar metadatos de citación en GitHub, pero el DOI placeholder no debe usarse en una publicación final.
-
 ## Cuándo citar esta edición de citación
 
 - Cuando tu trabajo haya usado directamente esta edición editorial multilingüe.
@@ -40,7 +36,7 @@ BaiFu. (2026). *MiroFish Citation Edition* (Versión 0.1.2-citation.1) [Software
   year    = {2026},
   url     = {https://github.com/ulissesflores/mirofish-citation-edition},
   doi     = {10.5281/zenodo.19189253},
-  note    = {Fork multilingüe preparado para citación, curado por Ulisses Flores}
+  note    = {Fork multilingüe preparado para citación, curado por Carlos Ulisses Flores}
 }
 ```
 

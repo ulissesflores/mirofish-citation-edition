@@ -2,8 +2,6 @@
 
 **Languages:** [English](./CHANGELOG.md) | [Português do Brasil](./CHANGELOG-pt-BR.md) | [Italiano](./CHANGELOG-it.md) | [Español](./CHANGELOG-es.md) | [עברית](./CHANGELOG-he.md) | [日本語](./CHANGELOG-ja.md) | [简体中文](./CHANGELOG-zh-CN.md)
 
-Todas as mudanças editoriais relevantes desta edição de citação serão documentadas neste arquivo.
-
 ## [0.1.2-citation.1] - 2026-03-23
 
 ### Adicionado
@@ -24,8 +22,3 @@ Todas as mudanças editoriais relevantes desta edição de citação serão docu
 ### Proveniência
 
 Baseado no upstream MiroFish **v0.1.2** em `https://github.com/666ghj/MiroFish`, mais o commit upstream `1536a79` (`fix(readme): update Discord link to valid invite URL`).
-
-### Atualizações pendentes
-
-- Confirmar ou atualizar a URL do fork `https://github.com/ulissesflores/mirofish-citation-edition` caso o slug do repositório mude.
-- Atualizar o changelog sempre que forem introduzidas mudanças de código, dependências ou empacotamento.

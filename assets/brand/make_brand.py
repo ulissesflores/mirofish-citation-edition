@@ -167,7 +167,7 @@ LANGS = {
         "dec": ",",
         "rtl": False,
         "kicker": "EDIÇÃO DE CITAÇÃO NÃO OFICIAL DO MIROFISH · AGPL-3.0",
-        "title": ("MiroFish Citation Edition", "feita para ser citada, com os créditos."),
+        "title": ("MiroFish Citation Edition", "feita para ser citada, com crédito mantido."),
         "thesis": "A autoria original continua com BaiFu (666ghj) e os colaboradores do upstream.",
         "sub": "Versão upstream v{up} · DOI do Zenodo {doi} · {n} idiomas",
         "hero": "idiomas da documentação:\nLEIA-ME, aviso, changelog,\nguia de citação e FAQ",

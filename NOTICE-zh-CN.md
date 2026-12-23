@@ -12,7 +12,7 @@ MiroFish 软件的原始作者身份仍然属于 **BaiFu (GitHub: 666ghj)** 以�
 
 ## 这个 fork 的编辑性贡献
 
-这个 fork 增加了多语言文档、引用元数据、release 政策、FAQ、`llms.txt` 清单，以及面向学术引用与负责任传播的来源说明。这些编辑性贡献由 **Ulisses Flores** 策展。
+这个 fork 增加了多语言文档、引用元数据、release 政策、FAQ、`llms.txt` 清单，以及面向学术引用与负责任传播的来源说明。这些编辑性贡献由 **Carlos Ulisses Flores** 策展。
 
 ## 这个 fork 不主张什么
 
@@ -35,4 +35,4 @@ MiroFish 软件的原始作者身份仍然属于 **BaiFu (GitHub: 666ghj)** 以�
 
 ## 策展人 / 维护者
 
-**Ulisses Flores** · https://www.ulissesflores.com
+**Carlos Ulisses Flores** · https://www.ulissesflores.com

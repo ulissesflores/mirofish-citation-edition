@@ -9,8 +9,8 @@ engine, derived from the upstream project (`666ghj/MiroFish`) under the GNU Affe
 
 - A problem in the engine itself (a bug, a feature, a security issue in the upstream code): report it upstream. This edition
   does not change the engine's behaviour.
-- A problem in what this edition adds (the citation metadata, the translated documentation, the attribution in `NOTICE.md`,
-  the container build): open an issue or a pull request here.
+- A problem in what this edition adds (the citation metadata, the translated documentation, the attribution in
+  `NOTICE.md`): open an issue or a pull request here.
 
 ## Setup
 

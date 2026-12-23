@@ -7,11 +7,12 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
-[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
+[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-valid-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
 
-> MiroFish のための非公式・多言語・学術引用対応 fork。ソフトウェア引用、Zenodo アーカイブ、検索・LLM での高い可読性を目的としています。
+> 引用されるために作られた MiroFish の非公式版です。ソフトウェアは同じで、引用メタデータ、DOI 付きで保存されたリリース、7 言語のドキュメントを加えています。
+
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | [Italiano](./README-it.md) | [Español](./README-es.md) | [עברית](./README-he.md) | **日本語** | [简体中文](./README-zh-CN.md)
 
 <picture>
@@ -25,78 +26,58 @@
 </picture></p>
 <p align="center"><sub>リポジトリのルートでのターミナル録画：引用メタデータを検証し、APA 形式の引用を出力します。<code>uv</code> が必要です。vhs で <code>assets/demo/cite-*.tape</code> から録画しました。ターミナルの文字は英語です。</sub></p>
 
+## このリポジトリについて
 
-## このリポジトリとは何か
+これは **MiroFish** の編集・保存用の fork です。ソフトウェアは上流のコミット `1536a79` のもので、コードに変更はありません。この版が変更したのは、ドキュメント、メタデータ、図、リポジトリのワークフローだけです。
 
-このリポジトリは **MiroFish** の編集・アーカイブ目的の fork です。ソフトウェアを引用しやすくし、見つけやすくし、複数言語で理解しやすくするために設計されています。upstream のライセンスと来歴を保持しつつ、引用メタデータ、Zenodo 向けメタデータ、多言語ドキュメント、来歴通知、FAQ、`llms.txt` マニフェストを追加します。
+MiroFish を使った研究が、固定され保存された一つの版を引用できるようにするためのものです。
 
-## MiroFish とは何か
+## MiroFish について
 
-MiroFish は upstream プロジェクトにより、多数のエージェントを用いる予測エンジンおよび群知能システムとして説明されています。現実世界のシード情報を受け取り、高忠実度の並行デジタル世界を構築し、多数のエージェントが相互作用・進化し、シナリオ報告を生成します。
+MiroFish の著者は、これを多数のエージェントと群知能による予測エンジンと説明しています。現実世界の素材を受け取り、模擬世界を作り、その中でエージェントを相互作用させてシナリオ報告書を書かせます。この版では予測の検証は行っていません。
 
-## なぜこの引用版が存在するのか
+## 引用の方法
 
-- `CITATION.cff` により GitHub ネイティブのソフトウェア引用を有効にするため。
-- `.zenodo.json` により Zenodo DOI 付与の準備をするため。
-- 複数言語のキュレーション文書で言語障壁を下げるため。
-- 明示的な見出し、エンティティ名、FAQ 形式の内容によって検索・answer engine・LLM の発見性を高めるため。
-- 著者性、来歴、編集範囲を明確にし、fork が原著者であるかのように誤解されないようにするため。
-- 安定して引用可能な版を upstream **v0.1.2** の release 系統と、この fork の現在の状態に結び付けるため。
+この保存版そのものを引用するには、バージョン DOI `10.5281/zenodo.19189253` を使ってください。
 
-## 著者性とクレジット方針
+> BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
-元のソフトウェア著者性は **BaiFu (GitHub: 666ghj)** と upstream の貢献者に残ります。**Ulisses Flores** はこの引用版のキュレーター／編集者／翻訳者／メンテナとして位置づけられ、コアソフトウェアの原著者ではありません。この fork に対して発行される DOI は、この派生版のアーカイブ済みリリースを識別するものであり、元の著者性を書き換えるものではありません。
+原著者、設計、実装に触れる場合は、上流リポジトリ <https://github.com/666ghj/MiroFish> も引用または言及してください。
 
-## この fork の範囲
+GitHub の「Cite this repository」ボタンは [`CITATION.cff`](./CITATION.cff) を読み取ります。BibTeX とその他の場合は[引用ガイド](./docs/CITATION-GUIDE-ja.md)にあります。
 
-- 多言語の編集ドキュメント。
-- GitHub と Zenodo 用の機械可読な引用メタデータ。
-- 明確な来歴と帰属の記述。
-- 検索に強い FAQ と LLM 向けリポジトリマップ。
-- 安定した引用のための release / changelog 規約。
-- 将来のパッケージングまたは編集上の改善の可能性。ただし必ず明示的に記録します。
+## 著者
 
-## 推奨される引用ワークフロー
+ソフトウェアの著者は、引き続き **BaiFu (GitHub: 666ghj)** と上流の貢献者です。**Carlos Ulisses Flores** はこの引用版の編集、翻訳、保守を担当しており、ソフトウェアの著者ではありません。DOI はこの fork の保存されたリリースを示すもので、ソフトウェアの著者を変えるものではありません。
 
-- `CITATION.cff` が有効になったら GitHub の “Cite this repository” を使用してください。
-- このアーカイブ済み版を引用する際は、version DOI `10.5281/zenodo.19189253` を使用してください。
-- 研究で実際に使用した多言語引用版を正確に示したい場合は、この fork のアーカイブ済み release を引用してください。
-- 元の著者性、元実装、upstream 側の革新について述べる場合は、MiroFish の upstream リポジトリにも言及または追加引用してください。
+## この版で追加したファイル
 
-## この版で追加されたファイル
+- `CITATION.cff`、`codemeta.json`、`.zenodo.json`：引用と保存のメタデータ
+- `NOTICE*.md`：著者と来歴
+- `docs/CITATION-GUIDE*.md`、`docs/FAQ*.md`、`CHANGELOG*.md`：ガイド、質問、履歴
+- `llms.txt`：言語モデル向けの短いリポジトリ案内
+- `_README.md`、`_README-EN.md`：上流の元の README
+- `assets/`、`tests/`：図、録画、テスト
 
-- `CITATION.cff` — GitHub 用引用メタデータ。
-- `.zenodo.json` — Zenodo 用アーカイブメタデータ。
-- `NOTICE*.md` — 著者性、来歴、引用倫理。
-- `CHANGELOG*.md` — 透明な編集履歴。
-- `docs/CITATION-GUIDE*.md` — 人間向け引用ガイド。
-- `docs/FAQ*.md` — 検索に強い Q&A ドキュメント。
-- `llms.txt` — LLM 向けリポジトリマップ。
-
-## SEO / GEO / LLM のための発見性設計
-
-このドキュメントは、明示的なエンティティ名、検索風の質問、平易な要約、安定した版ラベル、機械可読メタデータを意図的に使用しています。これにより、古典的検索、answer engine、言語モデルにおける発見性と grounding が向上し、著者性や公式性についての誤解を避けます。
-
-## 推奨 GitHub トピック
-
-`mirofish, multi-agent-systems, swarm-intelligence, research-software, software-citation, zenodo, multilingual-documentation, llms-txt, agpl, scientific-citation`
+`codemeta.json`、`assets/`、`tests/` は保存されたリリースの後に追加したもので、そのリリースには含まれていません。
 
 ## リポジトリの状態
 
-- upstream プロジェクト: `https://github.com/666ghj/MiroFish`
-- upstream release アンカー: `v0.1.2`
-- `v0.1.2` 後に含まれている追加 upstream commit: `1536a79`
-- 引用版バージョン: `0.1.2-citation.1`
-- release タグ: `v0.1.2-citation.1`
-- upstream から保持している内部パッケージ manifest バージョン: `0.1.0`
-- version DOI: `10.5281/zenodo.19189253`
-- Zenodo record: `https://zenodo.org/records/19189253`
-- upstream から保持されるライセンス: AGPL-3.0
+- 上流の基準：`v0.1.2` とコミット `1536a79`（README のリンクだけを変更）
+- この版：`0.1.2-citation.1`、タグ `v0.1.2-citation.1`
+- パッケージのマニフェストは上流のバージョン `0.1.0` のまま
+- 保存されたリリース：<https://doi.org/10.5281/zenodo.19189253>
+- ライセンス：AGPL-3.0（上流から継承）。ヘッダーに記載があるファイルは CC-BY-4.0
 
-## クイックリンク
+## リンク
 
-- [upstream リポジトリ](https://github.com/666ghj/MiroFish)
+- [上流リポジトリ](https://github.com/666ghj/MiroFish)
+- [プロジェクトページ（英語）](https://ulissesflores.com/en/repositorios/mirofish-citation-edition)
 - [引用ガイド](./docs/CITATION-GUIDE-ja.md)
-- [来歴通知](./NOTICE-ja.md)
-- [FAQ](./docs/FAQ-ja.md)
+- [著者に関する告知](./NOTICE-ja.md)
+- [よくある質問](./docs/FAQ-ja.md)
 - [llms.txt](./llms.txt)
+
+---
+
+編集：**Carlos Ulisses Flores** · [ulissesflores.com](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765)

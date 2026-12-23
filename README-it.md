@@ -7,11 +7,12 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
-[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
+[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-valid-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
 
-> Fork non ufficiale, multilingue e pronto per la citazione scientifica di MiroFish, pensato per citazioni del software, archiviazione su Zenodo e massima chiarezza di reperibilità.
+> Un'edizione non ufficiale di MiroFish fatta per essere citata: lo stesso software, con metadati di citazione, una versione archiviata con DOI e documentazione in sette lingue.
+
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | [Português do Brasil](./README-pt-BR.md) | **Italiano** | [Español](./README-es.md) | [עברית](./README-he.md) | [日本語](./README-ja.md) | [简体中文](./README-zh-CN.md)
 
 <picture>
@@ -25,78 +26,58 @@
 </picture></p>
 <p align="center"><sub>Registrazione del terminale dalla radice del repository: i metadati di citazione vengono validati e la citazione APA viene stampata. Richiede <code>uv</code>; registrato con vhs da <code>assets/demo/cite-*.tape</code>; il testo del terminale è in inglese.</sub></p>
 
+## Che cos'è questo repository
 
-## Che cos’è questo repository
+Questo è un fork editoriale e di archivio di **MiroFish**. Il software è quello del commit `1536a79` dell'upstream, senza modifiche al codice: questa edizione cambia solo documentazione, metadati, figure e flussi del repository.
 
-Questo repository è un fork editoriale e archivistico di **MiroFish**. È progettato per rendere il software più facile da citare, più facile da trovare e più facile da comprendere in più lingue. Conserva la licenza e la provenienza upstream, aggiungendo metadati di citazione, metadati pronti per Zenodo, documentazione multilingue, note di provenienza, FAQ e un manifesto `llms.txt`.
+Esiste perché un lavoro che ha usato MiroFish possa citare una versione fissa e archiviata.
 
-## Che cos’è MiroFish
+## Che cos'è MiroFish
 
-MiroFish è presentato dal progetto upstream come un motore predittivo multi-agente e di swarm intelligence. Riceve materiale-seme dal mondo reale, costruisce un mondo digitale parallelo ad alta fedeltà e permette a grandi numeri di agenti di interagire, evolvere e produrre report di scenario.
+I suoi autori presentano MiroFish come un motore di previsione con molti agenti e intelligenza di sciame: riceve materiale dal mondo reale, costruisce un mondo simulato e vi lascia interagire gli agenti per scrivere rapporti di scenario. Questa edizione non ha messo alla prova le previsioni.
 
-## Perché esiste questa edizione per la citazione
+## Come citare
 
-- Abilitare la citazione nativa su GitHub tramite `CITATION.cff`.
-- Preparare il repository alla generazione di DOI su Zenodo tramite `.zenodo.json`.
-- Ridurre le barriere linguistiche con documentazione curata in più lingue.
-- Migliorare la reperibilità in ricerca, answer engines e LLM con titoli espliciti, nomi di entità e contenuti in stile FAQ.
-- Dichiarare con chiarezza autorialità, provenienza e portata editoriale, evitando qualsiasi falsa attribuzione della paternità originale.
-- Ancorare un’edizione stabile e citabile alla linea di release upstream **v0.1.2** e allo stato attuale di questo fork.
+Per citare esattamente questa edizione archiviata, usare il DOI della versione `10.5281/zenodo.19189253`:
 
-## Politica di autorialità e attribuzione
+> BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
-La paternità originaria del software rimane a **BaiFu (GitHub: 666ghj)** e ai contributori upstream. **Ulisses Flores** è qui presentato come curatore/editor/traduttore/manutentore di questa edizione per la citazione, non come autore originario del software di base. Qualsiasi DOI generato per questo fork identifica la release archiviata di questa edizione derivata; non riscrive l’autorialità originale.
+Paternità, progetto o implementazione originali: citare o menzionare anche il repository upstream, <https://github.com/666ghj/MiroFish>.
 
-## Ambito di questo fork
+Il pulsante “Cite this repository” di GitHub legge [`CITATION.cff`](./CITATION.cff). BibTeX e altri casi sono nella [guida alla citazione](./docs/CITATION-GUIDE-it.md).
 
-- Documentazione editoriale multilingue.
-- Metadati di citazione leggibili da GitHub e Zenodo.
-- Dichiarazioni chiare di provenienza e attribuzione.
-- FAQ orientata alla ricerca e mappa del repository orientata agli LLM.
-- Convenzioni di release e changelog per una citazione stabile.
-- Eventuali miglioramenti futuri di packaging o editoriali, sempre registrati in modo esplicito.
+## Paternità
 
-## Flusso di citazione consigliato
-
-- Usa il riquadro “Cite this repository” di GitHub quando `CITATION.cff` è attivo.
-- Usa il DOI versionato `10.5281/zenodo.19189253` quando citi questa edizione archiviata.
-- Cita la release archiviata del fork quando devi indicare esattamente l’edizione multilingue utilizzata nel tuo lavoro.
-- Menziona o cita anche il repository upstream di MiroFish quando discuti la paternità originale, l’implementazione originaria o l’innovazione del progetto di partenza.
+La paternità del software resta di **BaiFu (GitHub: 666ghj)** e dei collaboratori dell'upstream. **Carlos Ulisses Flores** cura, traduce e mantiene questa edizione per la citazione e non è autore del software. Il DOI identifica la versione archiviata di questo fork; non cambia chi ha scritto il software.
 
 ## File aggiunti in questa edizione
 
-- `CITATION.cff` — metadati di citazione per GitHub.
-- `.zenodo.json` — metadati Zenodo per l’archiviazione.
-- `NOTICE*.md` — autorialità, provenienza ed etica della citazione.
-- `CHANGELOG*.md` — cronologia editoriale trasparente.
-- `docs/CITATION-GUIDE*.md` — guida umana alla citazione.
-- `docs/FAQ*.md` — documentazione domanda-risposta orientata alla ricerca.
-- `llms.txt` — mappa del repository orientata agli LLM.
+- `CITATION.cff`, `codemeta.json`, `.zenodo.json`: metadati di citazione e di archivio
+- `NOTICE*.md`: paternità e provenienza
+- `docs/CITATION-GUIDE*.md`, `docs/FAQ*.md`, `CHANGELOG*.md`: guida, domande e cronologia
+- `llms.txt`: una breve mappa del repository per i modelli linguistici
+- `_README.md`, `_README-EN.md`: i README originali dell'upstream
+- `assets/`, `tests/`: le figure, la registrazione e un test
 
-## Strategia di reperibilità per SEO / GEO / LLM
-
-La documentazione usa intenzionalmente nomi di entità espliciti, domande in stile ricerca, riassunti in linguaggio semplice, etichette di versione stabili e metadati leggibili da macchina. Questo migliora la reperibilità nei motori di ricerca classici, nei motori di risposta e nei modelli linguistici senza creare false pretese di autorialità o ufficialità.
-
-## Topic GitHub suggeriti
-
-`mirofish, multi-agent-systems, swarm-intelligence, research-software, software-citation, zenodo, multilingual-documentation, llms-txt, agpl, scientific-citation`
+`codemeta.json`, `assets/` e `tests/` sono successivi alla versione archiviata e non ne fanno parte.
 
 ## Stato del repository
 
-- Progetto upstream: `https://github.com/666ghj/MiroFish`
-- Ancora di release upstream: `v0.1.2`
-- Commit upstream aggiuntivo incluso dopo `v0.1.2`: `1536a79`
-- Versione dell’edizione di citazione: `0.1.2-citation.1`
-- Tag di release: `v0.1.2-citation.1`
-- Versioni interne dei manifest di pacchetto preservate dall’upstream: `0.1.0`
-- DOI versionato: `10.5281/zenodo.19189253`
-- Record Zenodo: `https://zenodo.org/records/19189253`
-- Licenza preservata dall’upstream: AGPL-3.0
+- Base upstream: `v0.1.2` più il commit `1536a79`, che cambia solo un link del README
+- Questa edizione: `0.1.2-citation.1`, tag `v0.1.2-citation.1`
+- I manifesti dei pacchetti mantengono la versione upstream, `0.1.0`
+- Versione archiviata: <https://doi.org/10.5281/zenodo.19189253>
+- Licenza: AGPL-3.0, ereditata dall'upstream; CC-BY-4.0 dove lo indica l'intestazione del file
 
-## Collegamenti rapidi
+## Collegamenti
 
 - [Repository upstream](https://github.com/666ghj/MiroFish)
+- [Pagina del progetto](https://ulissesflores.com/it/repositorios/mirofish-citation-edition)
 - [Guida alla citazione](./docs/CITATION-GUIDE-it.md)
-- [Notice](./NOTICE-it.md)
-- [FAQ](./docs/FAQ-it.md)
+- [Avviso di paternità](./NOTICE-it.md)
+- [Domande frequenti](./docs/FAQ-it.md)
 - [llms.txt](./llms.txt)
+
+---
+
+A cura di **Carlos Ulisses Flores** · [ulissesflores.com](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765)

@@ -12,7 +12,7 @@ A autoria original do software MiroFish permanece com **BaiFu (GitHub: 666ghj)**
 
 ## Contribuição editorial deste fork
 
-Este fork adiciona documentação multilíngue, metadados de citação, política de release, FAQ, manifesto `llms.txt` e linguagem de proveniência voltada à citação acadêmica e à disseminação responsável. Essas contribuições editoriais são curadas por **Ulisses Flores**.
+Este fork adiciona documentação multilíngue, metadados de citação, política de release, FAQ, manifesto `llms.txt` e linguagem de proveniência voltada à citação acadêmica e à disseminação responsável. Essas contribuições editoriais são curadas por **Carlos Ulisses Flores**.
 
 ## O que este fork não reivindica
 
@@ -35,4 +35,4 @@ A licença AGPL-3.0 do upstream deve ser preservada. Este aviso complementa a li
 
 ## Curador / mantenedor
 
-**Ulisses Flores** · https://www.ulissesflores.com
+**Carlos Ulisses Flores** · https://www.ulissesflores.com

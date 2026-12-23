@@ -12,7 +12,7 @@ MiroFish ソフトウェアの元の著者性は **BaiFu (GitHub: 666ghj)** と 
 
 ## この fork における編集上の貢献
 
-この fork は、多言語ドキュメント、引用メタデータ、release 方針、FAQ、`llms.txt` マニフェスト、そして学術引用と責任ある普及を支援するための来歴表現を追加します。これらの編集上の貢献は **Ulisses Flores** によりキュレーションされています。
+この fork は、多言語ドキュメント、引用メタデータ、release 方針、FAQ、`llms.txt` マニフェスト、そして学術引用と責任ある普及を支援するための来歴表現を追加します。これらの編集上の貢献は **Carlos Ulisses Flores** によりキュレーションされています。
 
 ## この fork が主張しないこと
 
@@ -35,4 +35,4 @@ upstream の AGPL-3.0 ライセンスは保持しなければなりません。�
 
 ## キュレーター / メンテナ
 
-**Ulisses Flores** · https://www.ulissesflores.com
+**Carlos Ulisses Flores** · https://www.ulissesflores.com

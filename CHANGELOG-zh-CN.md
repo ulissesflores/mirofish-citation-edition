@@ -2,8 +2,6 @@
 
 **Languages:** [English](./CHANGELOG.md) | [Português do Brasil](./CHANGELOG-pt-BR.md) | [Italiano](./CHANGELOG-it.md) | [Español](./CHANGELOG-es.md) | [עברית](./CHANGELOG-he.md) | [日本語](./CHANGELOG-ja.md) | [简体中文](./CHANGELOG-zh-CN.md)
 
-这个引用版的重要编辑变更都会记录在此文件中。
-
 ## [0.1.2-citation.1] - 2026-03-23
 
 ### 新增
@@ -24,8 +22,3 @@
 ### 来源
 
 基于 `https://github.com/666ghj/MiroFish` 的上游 MiroFish **v0.1.2**，并额外包含上游 commit `1536a79`（`fix(readme): update Discord link to valid invite URL`）。
-
-### 待更新事项
-
-- 如果仓库 slug 发生变化，确认或更新 fork URL `https://github.com/ulissesflores/mirofish-citation-edition`。
-- 每当引入代码层、依赖层或打包层修改时，都要更新 changelog。

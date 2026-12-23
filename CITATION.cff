@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this citation edition, cite the archived Zenodo release once minted and acknowledge the upstream MiroFish project in your text when original authorship matters."
+message: "If you use this citation edition, cite the archived Zenodo release and acknowledge the upstream MiroFish project in your text when original authorship matters."
 title: "MiroFish Citation Edition"
-abstract: "Unofficial, multilingual, citation-ready editorial fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-discoverability documentation."
+abstract: "Unofficial editorial fork of MiroFish made to be cited: the upstream software with no change to its code, plus citation metadata, an archived release with a DOI and documentation in seven languages."
 type: software
 authors:
   - name: "BaiFu (GitHub: 666ghj)"
 contact:
   - family-names: "Flores"
-    given-names: "Ulisses"
+    given-names: "Carlos Ulisses"
     orcid: "https://orcid.org/0000-0002-6034-7765"
-    website: "https://www.ulissesflores.com"
+    website: "https://ulissesflores.com"
 repository-code: "https://github.com/ulissesflores/mirofish-citation-edition"
 url: "https://github.com/ulissesflores/mirofish-citation-edition"
 version: "0.1.2-citation.1"

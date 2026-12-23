@@ -12,7 +12,7 @@ Gracias por echar un vistazo. Este repositorio es una edición de cita multiling
 ## Dónde va cada cambio
 
 - Un problema en el propio motor (un bug, una funcionalidad, una falla de seguridad en el código original): repórtalo en el proyecto original. Esta edición no cambia el comportamiento del motor.
-- Un problema en lo que esta edición añade (los metadatos de cita, la documentación traducida, la atribución en `NOTICE.md`, el build del contenedor): abre una issue o un pull request aquí.
+- Un problema en lo que esta edición añade (los metadatos de cita, la documentación traducida, la atribución en `NOTICE.md`): abre una issue o un pull request aquí.
 
 ## Configuración
 

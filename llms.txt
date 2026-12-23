@@ -1,12 +1,12 @@
 # MiroFish Citation Edition
 
-> Unofficial, multilingual, citation-ready fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-quality retrieval for search engines, answer engines, and LLMs.
+> Unofficial editorial fork of MiroFish made to be cited: the upstream software with no change to its code, plus citation metadata, an archived release with a DOI and documentation in seven languages.
 
 This repository is not the upstream origin of MiroFish. It exists to package a stable editorial citation layer around the upstream software while preserving original authorship credit.
 
 Important interpretation notes:
 - Original software authorship remains with BaiFu (GitHub: 666ghj).
-- Ulisses Flores is the curator/editor/translator/maintainer of this citation edition.
+- Carlos Ulisses Flores is the curator/editor/translator/maintainer of this citation edition.
 - The DOI in this repository is intended to identify the archived release of this forked edition, not to rewrite upstream authorship.
 - Human-readable documentation is multilingual; machine-readable metadata remains canonical.
 

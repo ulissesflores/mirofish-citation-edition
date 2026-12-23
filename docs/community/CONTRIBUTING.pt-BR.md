@@ -12,7 +12,7 @@ Obrigado por dar uma olhada. Este repositório é uma edição de citação mult
 ## Onde vai cada mudança
 
 - Um problema no próprio motor (um bug, uma funcionalidade, uma falha de segurança no código original): relate no projeto original. Esta edição não altera o comportamento do motor.
-- Um problema no que esta edição acrescenta (os metadados de citação, a documentação traduzida, a atribuição em `NOTICE.md`, o build do contêiner): abra uma issue ou um pull request aqui.
+- Um problema no que esta edição acrescenta (os metadados de citação, a documentação traduzida, a atribuição em `NOTICE.md`): abra uma issue ou um pull request aqui.
 
 ## Configuração
 

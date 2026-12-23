@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "name": "MiroFish Citation Edition",
-  "description": "Unofficial, multilingual, citation-ready editorial fork of MiroFish focused on software citation, Zenodo archival, provenance clarity, and high-discoverability documentation.",
+  "description": "Unofficial editorial fork of MiroFish made to be cited: the upstream software with no change to its code, plus citation metadata, an archived release with a DOI and documentation in seven languages.",
   "codeRepository": "https://github.com/ulissesflores/mirofish-citation-edition",
   "license": "https://spdx.org/licenses/AGPL-3.0-only",
   "version": "0.1.2-citation.1",
@@ -10,11 +10,7 @@
   "author": [
     {
       "@type": "Person",
-      "name": "BaiFu",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Shanda / BUPT"
-      }
+      "name": "BaiFu"
     }
   ],
   "editor": [

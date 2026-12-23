@@ -20,14 +20,6 @@
 - 在讨论原始实现或原始创新时。
 - 在比较这个引用版与上游仓库时。
 
-## 第一次 release 之后如何记录已生成的 DOI
-
-- 先创建 GitHub release。
-- 在 Zenodo 中启用该仓库并归档 release。
-- 对于这次 release，版本 DOI 是 `10.5281/zenodo.19189253`。
-- 把生成的版本 DOI 记录到 main 分支文档和面向人的引用示例中。
-- 不要仅仅为了把 DOI 写进已归档的产物而再创建第二个 release。
-
 ## 本仓库中的元数据逻辑
 
 - `CITATION.cff` 用于 GitHub 的引用展示。

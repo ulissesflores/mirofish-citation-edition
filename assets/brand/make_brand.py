@@ -142,6 +142,7 @@ def mark(c, t, x, y):
         c.rect(bx, y - 9, 7 * sign if sign > 0 else -7, 1.6, fc=t["accent"], ec="none")
     c.dot(x + 23, y, 5, fc=t["accent"], ec="none")
 
+LATIN = re.compile(r"[A-Za-z0-9](?:[\w./: -]*[A-Za-z0-9])?", re.ASCII)
 
 LANGS = {
     "en": {
@@ -420,6 +421,10 @@ class Canvas:
         """
         if self.rtl:
             x, ha = self.width - x, {"left": "right", "right": "left"}.get(ha, ha)
+            # Each line runs from right to left, also when it starts with a Latin word, and each
+            # Latin or numeric run (a name, a DOI) is isolated so its parts keep their order.
+            lines = (LATIN.sub("\u2066\\g<0>\u2069", line) for line in s.split("\n"))
+            s = "\n".join("\u200f" + line for line in lines)
         t = self.ax.text(x, y, s, ha=ha, **kw)
         if maxw:
             width = t.get_window_extent(self.fig.canvas.get_renderer()).width * 72 / self.fig.dpi

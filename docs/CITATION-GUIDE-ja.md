@@ -20,14 +20,6 @@
 - 元の実装または元の革新を論じる場合。
 - この引用版と upstream リポジトリを比較する場合。
 
-## 初回 release 後に発行済み DOI を記録する方法
-
-- GitHub release を作成する。
-- Zenodo でリポジトリを有効化し、その release をアーカイブする。
-- この release の version DOI は `10.5281/zenodo.19189253` です。
-- 発行された version DOI を main ブランチのドキュメントと人向けの引用例に記録する。
-- すでにアーカイブ済みの成果物へ DOI を埋め込むためだけに、2 回目の release を作成しない。
-
 ## このリポジトリにおけるメタデータの考え方
 
 - `CITATION.cff` は GitHub の引用表示向けです。

@@ -20,14 +20,6 @@ The primary citable object in this repository is the archived release of this fo
 - When discussing the original implementation or original innovation.
 - When comparing this citation edition to the upstream repository.
 
-## How to record the minted DOI after the first release
-
-- Create the GitHub release.
-- Enable the repository in Zenodo and archive the release.
-- For this release, the version DOI is `10.5281/zenodo.19189253`.
-- Record the minted version DOI in the main-branch documentation and human-facing citation examples.
-- Do not create a second release only to bake the DOI into the already archived artifact.
-
 ## Metadata logic in this repository
 
 - `CITATION.cff` is intended for GitHub citation rendering.

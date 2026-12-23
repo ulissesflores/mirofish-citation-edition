@@ -7,11 +7,12 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](./LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19189253.svg)](https://doi.org/10.5281/zenodo.19189253)
-[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-ready-success.svg)](./CITATION.cff)
+[![CITATION.cff](https://img.shields.io/badge/CITATION.cff-valid-success.svg)](./CITATION.cff)
 [![Upstream](https://img.shields.io/badge/upstream-666ghj%2FMiroFish-black.svg)](https://github.com/666ghj/MiroFish)
 [![Languages](https://img.shields.io/badge/languages-7-informational.svg)](./README.md)
 
-> Fork não oficial, multilíngue e preparado para citação científica do MiroFish, com foco em citação de software, arquivamento no Zenodo e alta clareza de descoberta.
+> Uma edição não oficial do MiroFish feita para ser citada: o mesmo software, com metadados de citação, uma versão arquivada com DOI e documentação em sete idiomas.
+
 **Languages:** [Hub](./README.md) | [English](./README-EN.md) | **Português do Brasil** | [Italiano](./README-it.md) | [Español](./README-es.md) | [עברית](./README-he.md) | [日本語](./README-ja.md) | [简体中文](./README-zh-CN.md)
 
 <picture>
@@ -25,78 +26,56 @@
 </picture></p>
 <p align="center"><sub>Gravação do terminal a partir da raiz do repositório: os metadados de citação são validados e a citação APA é impressa. Precisa do <code>uv</code>; gravado com vhs a partir de <code>assets/demo/cite-*.tape</code>; o texto do terminal está em inglês.</sub></p>
 
+## O que é este repositório
 
-## O que este repositório é
+Este é um fork editorial e de arquivo do **MiroFish**. O software é o do commit `1536a79` do upstream, sem mudança no código: esta edição altera só documentação, metadados, figuras e fluxos do repositório.
 
-Este repositório é um fork editorial e arquivístico do **MiroFish**. Ele foi desenhado para tornar o software mais fácil de citar, mais fácil de encontrar e mais fácil de entender em vários idiomas. Preserva a licença e a proveniência do upstream, ao mesmo tempo em que adiciona metadados de citação, metadados prontos para Zenodo, documentação multilíngue, avisos de proveniência, FAQ e um manifesto `llms.txt`.
+Ela existe para que um trabalho que usou o MiroFish possa citar uma versão fixa e arquivada.
 
 ## O que é o MiroFish
 
-O MiroFish é apresentado pelo projeto upstream como um motor de previsão com múltiplos agentes e inteligência de enxame. Ele recebe material-semente do mundo real, constrói um mundo digital paralelo de alta fidelidade e permite que grandes quantidades de agentes interajam, evoluam e gerem relatórios de cenário.
+Seus autores apresentam o MiroFish como um motor de previsão com muitos agentes e inteligência de enxame: ele recebe material do mundo real, constrói um mundo simulado e deixa agentes interagirem nele para escrever relatórios de cenário. Esta edição não testou as previsões.
 
-## Por que esta edição de citação existe
+## Como citar
 
-- Habilitar citação nativa no GitHub por meio de `CITATION.cff`.
-- Preparar o repositório para geração de DOI no Zenodo por meio de `.zenodo.json`.
-- Reduzir barreiras linguísticas com documentação curada em vários idiomas.
-- Melhorar descoberta em busca, answer engines e LLMs com headings explícitos, entidades nomeadas e conteúdo em formato de FAQ.
-- Declarar autoria, proveniência e escopo editorial com clareza, sem dar a entender que o fork é a autoria original.
-- Ancorar uma edição estável e citável na linha de release upstream **v0.1.2** e no estado atual deste fork.
+Para citar exatamente esta edição arquivada, use o DOI da versão `10.5281/zenodo.19189253`:
 
-## Política de autoria e crédito
+> BaiFu. (2026). *MiroFish Citation Edition* (Version 0.1.2-citation.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.19189253
 
-A autoria original do software permanece com **BaiFu (GitHub: 666ghj)** e os contribuidores do upstream. **Ulisses Flores** aparece aqui como curador/editor/tradutor/mantenedor desta edição de citação, e não como autor originário do software-base. Qualquer DOI emitido para este fork identifica a release arquivada desta edição derivada; ele não reescreve a autoria original.
+Autoria, projeto ou implementação originais: cite ou mencione também o repositório upstream, <https://github.com/666ghj/MiroFish>.
 
-## Escopo deste fork
+O botão “Cite this repository” do GitHub lê o [`CITATION.cff`](./CITATION.cff). BibTeX e outros casos estão no [guia de citação](./docs/CITATION-GUIDE-pt-BR.md).
 
-- Documentação editorial multilíngue.
-- Metadados de citação legíveis por máquina para GitHub e Zenodo.
-- Declarações claras de proveniência e atribuição.
-- FAQ amigável para busca e mapa do repositório amigável para LLMs.
-- Convenções de release e changelog para citação estável.
-- Possíveis melhorias futuras de empacotamento ou editoriais, sempre registradas explicitamente.
+## Autoria
 
-## Fluxo recomendado de citação
-
-- Use a caixa “Cite this repository” do GitHub quando o `CITATION.cff` estiver ativo.
-- Use o DOI versionado `10.5281/zenodo.19189253` ao citar esta edição arquivada.
-- Cite a release arquivada do fork quando você precisar indicar exatamente a edição multilíngue usada no seu trabalho.
-- Mencione ou cite adicionalmente o repositório upstream do MiroFish quando estiver discutindo autoria original, implementação original ou inovação do projeto de origem.
+A autoria do software continua com **BaiFu (GitHub: 666ghj)** e os colaboradores do upstream. **Carlos Ulisses Flores** edita, traduz e mantém esta edição de citação, e não é autor do software. O DOI identifica a versão arquivada deste fork; não muda quem escreveu o software.
 
 ## Arquivos adicionados nesta edição
 
-- `CITATION.cff` — metadados de citação para o GitHub.
-- `.zenodo.json` — metadados específicos do Zenodo para arquivamento.
-- `NOTICE*.md` — autoria, proveniência e ética de citação.
-- `CHANGELOG*.md` — histórico editorial transparente.
-- `docs/CITATION-GUIDE*.md` — orientação humana de citação.
-- `docs/FAQ*.md` — documentação em perguntas e respostas amigável para busca.
-- `llms.txt` — mapa do repositório voltado a LLMs.
+- `CITATION.cff`, `codemeta.json`, `.zenodo.json`: metadados de citação e de arquivo
+- `NOTICE*.md`: autoria e proveniência
+- `docs/CITATION-GUIDE*.md`, `docs/FAQ*.md`, `CHANGELOG*.md`: guia, perguntas e histórico
+- `llms.txt`: um mapa curto do repositório para modelos de linguagem
+- `_README.md`, `_README-EN.md`: os READMEs originais do upstream
+- `assets/`, `tests/`: as figuras, a gravação e o teste que as liga aos metadados
 
-## Estratégia de descoberta
+## Situação do repositório
 
-A documentação usa deliberadamente nomes de entidades explícitos, perguntas em estilo de busca, resumos em linguagem simples, rótulos estáveis de versão e metadados legíveis por máquina. Isso melhora a descoberta por buscadores clássicos, motores de resposta e modelos de linguagem sem criar falsa impressão de autoria ou oficialidade.
+- Base do upstream: `v0.1.2` mais o commit `1536a79`, que muda só um link do README
+- Esta edição: `0.1.2-citation.1`, tag `v0.1.2-citation.1`
+- Os manifestos de pacote mantêm a versão do upstream, `0.1.0`
+- Versão arquivada: <https://doi.org/10.5281/zenodo.19189253>
+- Licença: AGPL-3.0, mantida do upstream
 
-## Tópicos sugeridos para o GitHub
-
-`mirofish, multi-agent-systems, swarm-intelligence, research-software, software-citation, zenodo, multilingual-documentation, llms-txt, agpl, scientific-citation`
-
-## Status do repositório
-
-- Projeto upstream: `https://github.com/666ghj/MiroFish`
-- Âncora de release upstream: `v0.1.2`
-- Commit upstream adicional incluído após `v0.1.2`: `1536a79`
-- Versão da edição de citação: `0.1.2-citation.1`
-- Tag de release: `v0.1.2-citation.1`
-- Versões internas de manifests de pacote preservadas do upstream: `0.1.0`
-- DOI versionado: `10.5281/zenodo.19189253`
-- Registro no Zenodo: `https://zenodo.org/records/19189253`
-- Licença preservada do upstream: AGPL-3.0
-
-## Links rápidos
+## Links
 
 - [Repositório upstream](https://github.com/666ghj/MiroFish)
+- [Página do projeto](https://ulissesflores.com/repositorios/mirofish-citation-edition)
 - [Guia de citação](./docs/CITATION-GUIDE-pt-BR.md)
-- [Aviso de proveniência](./NOTICE-pt-BR.md)
-- [FAQ](./docs/FAQ-pt-BR.md)
+- [Aviso de autoria](./NOTICE-pt-BR.md)
+- [Perguntas frequentes](./docs/FAQ-pt-BR.md)
 - [llms.txt](./llms.txt)
+
+---
+
+Curadoria de **Carlos Ulisses Flores** · [ulissesflores.com](https://ulissesflores.com) · [ORCID](https://orcid.org/0000-0002-6034-7765)

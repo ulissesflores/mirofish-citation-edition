@@ -20,14 +20,6 @@ O objeto citável principal neste repositório é a release arquivada deste fork
 - Ao discutir a implementação original ou a inovação original.
 - Ao comparar esta edição de citação com o repositório upstream.
 
-## Como registrar o DOI emitido após a primeira release
-
-- Crie a release no GitHub.
-- Habilite o repositório no Zenodo e arquive a release.
-- Para esta release, o DOI versionado é `10.5281/zenodo.19189253`.
-- Registre o DOI versionado emitido na documentação do branch principal e nos exemplos humanos de citação.
-- Não crie uma segunda release apenas para embutir o DOI no artefato já arquivado.
-
 ## Lógica de metadados neste repositório
 
 - `CITATION.cff` foi pensado para a renderização de citação no GitHub.
